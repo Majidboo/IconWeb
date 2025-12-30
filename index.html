@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IconHub | 1000+ Premium Icons - Copy & Paste</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --primary-light: #818cf8;
+            --secondary: #8b5cf6;
+            --accent: #06b6d4;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-300: #cbd5e1;
+            --gray-400: #94a3b8;
+            --gray-500: #64748b;
+            --gray-600: #475569;
+            --gray-700: #334155;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --border-radius: 12px;
+            --border-radius-sm: 8px;
+            --box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            --box-shadow-lg: 0 20px 40px -10px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 20px rgba(99, 102, 241, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            background-color: rgba(99, 102, 241, 0.95);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo i {
+            font-size: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 8px 12px;
+            border-radius: var(--border-radius-sm);
+        }
+
+        .nav-links a:hover {
+            color: white;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .nav-links a.active {
+            color: white;
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 0 3rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--gray-600);
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--gray-500);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* Search Section */
+        .search-section {
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .search-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .search-box {
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 1.25rem 1.5rem 1.25rem 4rem;
+            border: 2px solid var(--gray-200);
+            border-radius: var(--border-radius);
+            font-size: 1.1rem;
+            background: white;
+            transition: var(--transition);
+            box-shadow: var(--box-shadow);
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray-400);
+            font-size: 1.2rem;
+        }
+
+        .search-hint {
+            text-align: center;
+            margin-top: 1rem;
+            color: var(--gray-500);
+            font-size: 0.9rem;
+        }
+
+        /* Category Filter */
+        .category-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .category-section h3 {
+            margin-bottom: 1.5rem;
+            color: var(--gray-700);
+            font-weight: 600;
+        }
+
+        .category-filter {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .category-btn {
+            background: white;
+            border: 2px solid var(--gray-200);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gray-700);
+        }
+
+        .category-btn:hover {
+            border-color: var(--primary-light);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .category-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+        }
+
+        .category-btn i {
+            font-size: 1.1rem;
+        }
+
+        /* Main Content */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        /* Icons Container */
+        .icons-container {
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 2.5rem;
+            overflow: hidden;
+        }
+
+        .icons-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .icons-header h2 {
+            color: var(--gray-800);
+            font-weight: 700;
+        }
+
+        .icons-controls {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .view-toggle {
+            display: flex;
+            background: var(--gray-100);
+            border-radius: var(--border-radius-sm);
+            padding: 4px;
+        }
+
+        .view-toggle button {
+            background: none;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            color: var(--gray-500);
+            transition: var(--transition);
+        }
+
+        .view-toggle button.active {
+            background: white;
+            color: var(--primary);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .sort-select {
+            padding: 10px 16px;
+            border: 2px solid var(--gray-200);
+            border-radius: var(--border-radius-sm);
+            background: white;
+            color: var(--gray-700);
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .sort-select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        /* Icons Grid */
+        .icons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+            min-height: 500px;
+        }
+
+        .icon-item {
+            background: var(--gray-100);
+            border-radius: var(--border-radius);
+            padding: 2rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .icon-item:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: var(--box-shadow-lg);
+            background: white;
+        }
+
+        .icon-item i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            transition: var(--transition);
+        }
+
+        .icon-item:hover i {
+            transform: scale(1.1);
+        }
+
+        .icon-name {
+            font-size: 0.95rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            color: var(--gray-700);
+            width: 100%;
+            line-height: 1.4;
+        }
+
+        .copy-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--border-radius-sm);
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .copy-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .icon-type {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            font-size: 0.7rem;
+            padding: 4px 10px;
+            border-radius: 20px;
+            background: rgba(99, 102, 241, 0.1);
+            color: var(--primary);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .icon-tags {
+            display: flex;
+            gap: 4px;
+            margin-top: 0.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .icon-tag {
+            background: var(--gray-200);
+            color: var(--gray-600);
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 2rem;
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .sidebar-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .sidebar-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .sidebar-section h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1.5rem;
+            color: var(--gray-800);
+            font-weight: 600;
+        }
+
+        .sidebar-section h3 i {
+            color: var(--primary);
+        }
+
+        .instructions {
+            background: linear-gradient(135deg, var(--primary-light), var(--accent));
+            padding: 1.75rem;
+            border-radius: var(--border-radius);
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        .instructions h4 {
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .instructions ol {
+            padding-left: 1.5rem;
+        }
+
+        .instructions li {
+            margin-bottom: 0.75rem;
+            line-height: 1.5;
+        }
+
+        .recent-copies-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .recent-icon {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 1rem;
+            background: var(--gray-100);
+            border-radius: var(--border-radius-sm);
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .recent-icon:hover {
+            background: white;
+            border-color: var(--primary);
+            transform: translateX(5px);
+        }
+
+        .recent-icon i {
+            font-size: 1.5rem;
+            color: var(--primary);
+            min-width: 32px;
+        }
+
+        .recent-icon span {
+            font-weight: 500;
+            color: var(--gray-700);
+            flex: 1;
+        }
+
+        .recent-icon .copy-again {
+            background: none;
+            border: none;
+            color: var(--primary);
+            cursor: pointer;
+            padding: 6px;
+            border-radius: 6px;
+            transition: var(--transition);
+            opacity: 0;
+        }
+
+        .recent-icon:hover .copy-again {
+            opacity: 1;
+        }
+
+        .recent-icon .copy-again:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Features Grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--box-shadow-lg);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            color: var(--gray-800);
+        }
+
+        .feature-card p {
+            color: var(--gray-600);
+            line-height: 1.6;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 2px solid var(--gray-200);
+        }
+
+        .page-btn {
+            padding: 0.75rem 1.25rem;
+            background: white;
+            border: 2px solid var(--gray-200);
+            border-radius: var(--border-radius-sm);
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+            color: var(--gray-700);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .page-btn:hover:not(:disabled) {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .page-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .page-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        .page-info {
+            margin: 0 1.5rem;
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+
+        /* Loading Spinner */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 4rem;
+            grid-column: 1 / -1;
+        }
+
+        .spinner {
+            border: 4px solid var(--gray-200);
+            border-top: 4px solid var(--primary);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1.5rem;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 4rem 2rem;
+            grid-column: 1 / -1;
+            display: none;
+        }
+
+        .empty-state i {
+            font-size: 5rem;
+            color: var(--gray-300);
+            margin-bottom: 2rem;
+        }
+
+        .empty-state h3 {
+            color: var(--gray-700);
+            margin-bottom: 1rem;
+        }
+
+        .empty-state p {
+            color: var(--gray-500);
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--dark);
+            color: white;
+            padding: 1.25rem 1.75rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow-lg);
+            transform: translateX(400px);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 9999;
+            max-width: 400px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .toast.show {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .toast i {
+            font-size: 1.5rem;
+            color: var(--success);
+        }
+
+        .toast-content {
+            flex: 1;
+        }
+
+        .toast-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .toast-message {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95rem;
+        }
+
+        .toast-close {
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 4px;
+            transition: var(--transition);
+        }
+
+        .toast-close:hover {
+            color: white;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Copy Animation */
+        .icon-item.copied {
+            animation: copyPulse 0.6s ease;
+        }
+
+        @keyframes copyPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); box-shadow: 0 0 30px rgba(99, 102, 241, 0.4); }
+            100% { transform: scale(1); }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 4rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section ul li a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-section ul li a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gray-700);
+            color: var(--gray-400);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 1200px) {
+            .main-content {
+                grid-template-columns: 1fr 350px;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .icons-grid {
+                grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .stats {
+                gap: 2rem;
+            }
+            
+            .icons-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .icons-controls {
+                width: 100%;
+                justify-content: space-between;
+            }
+            
+            .category-btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .container {
+                padding: 0 16px;
+            }
+            
+            .hero {
+                padding: 3rem 0 2rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .icons-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            .pagination {
+                flex-wrap: wrap;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+
+        /* Dark Mode Toggle */
+        .dark-mode-toggle {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .dark-mode-toggle:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Quick Actions */
+        .quick-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .quick-action-btn {
+            padding: 0.75rem 1.5rem;
+            background: var(--gray-100);
+            border: 2px solid var(--gray-200);
+            border-radius: var(--border-radius-sm);
+            color: var(--gray-700);
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .quick-action-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* Export Options */
+        .export-options {
+            display: none;
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow-lg);
+            padding: 1.5rem;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 10px;
+            min-width: 250px;
+            z-index: 100;
+        }
+
+        .export-options.show {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .export-option {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 0.75rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .export-option:hover {
+            background: var(--gray-100);
+        }
+
+        /* Batch Select */
+        .batch-select-mode {
+            background: rgba(99, 102, 241, 0.1);
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            margin-top: 1.5rem;
+            display: none;
+        }
+
+        .batch-select-mode.active {
+            display: block;
+        }
+
+        .batch-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        /* Selected Count Badge */
+        .selected-count {
+            background: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-palette"></i>
+                    IconHub
+                </a>
+                <div class="nav-links">
+                    <a href="#" class="active"><i class="fas fa-home"></i> Home</a>
+                    <a href="#icon"><i class="fas fa-icons"></i> Icons</a>
+                   
+                    <button class="dark-mode-toggle" id="darkModeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Professional Icon Library</h1>
+            <p>Access 1000+ premium icons instantly. Copy with one click, paste anywhere. Perfect for designers, developers, and creators.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalIcons">1,250</span>
+                    <span class="stat-label">Premium Icons</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="totalCategories">15</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Free Usage</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search icons (e.g. 'home', 'user', 'settings', 'social')">
+                </div>
+                <div class="search-hint">
+                    <i class="fas fa-lightbulb"></i> Pro tip: Use <kbd>Ctrl</kbd> + <kbd>K</kbd> to focus search
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Filter -->
+    <section class="category-section">
+        <div class="container" id="icon">
+            <h3>Browse by Category</h3>
+            <div class="category-filter" id="categoryFilter">
+                <!-- Categories will be dynamically generated -->
+            </div>
+            <div class="quick-actions">
+                <button class="quick-action-btn" id="selectAllBtn">
+                    <i class="fas fa-check-square"></i> Select All
+                </button>
+                <button class="quick-action-btn" id="clearSelectionBtn">
+                    <i class="fas fa-times"></i> Clear Selection
+                </button>
+                <div style="position: relative;">
+                    <button class="quick-action-btn" id="exportBtn">
+                        <i class="fas fa-download"></i> Export
+                    </button>
+                    <div class="export-options" id="exportOptions">
+                        <div class="export-option" data-format="html">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <div>HTML Format</div>
+                                <small>Copy as HTML tags</small>
+                            </div>
+                        </div>
+                        <div class="export-option" data-format="css">
+                            <i class="fab fa-css3-alt"></i>
+                            <div>
+                                <div>CSS Content</div>
+                                <small>Copy CSS content values</small>
+                            </div>
+                        </div>
+                        <div class="export-option" data-format="json">
+                            <i class="fas fa-database"></i>
+                            <div>
+                                <div>JSON Data</div>
+                                <small>Export as JSON array</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="batch-select-mode" id="batchSelectMode">
+                <div class="batch-actions">
+                    <span class="selected-count" id="selectedCount">0 selected</span>
+                    <button class="copy-btn" id="copySelectedBtn">
+                        <i class="fas fa-copy"></i> Copy Selected
+                    </button>
+                    <button class="copy-btn" style="background: var(--danger);" id="clearBatchBtn">
+                        <i class="fas fa-times"></i> Clear
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Icons Grid -->
+            <div class="icons-container">
+                <div class="icons-header">
+                    <div>
+                        <h2>Icon Collection</h2>
+                        <p id="resultsInfo">Showing <span id="showingCount">0</span> of <span id="totalCount">0</span> icons</p>
+                    </div>
+                    <div class="icons-controls">
+                        <div class="view-toggle">
+                            <button class="active" data-view="grid"><i class="fas fa-th-large"></i></button>
+                            <button data-view="list"><i class="fas fa-list"></i></button>
+                        </div>
+                        <select class="sort-select" id="sortSelect">
+                            <option value="popularity">Most Popular</option>
+                            <option value="name">A to Z</option>
+                            <option value="newest">Newest</option>
+                            <option value="category">By Category</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>Loading premium icons...</p>
+                </div>
+                
+                <div class="icons-grid" id="iconsGrid">
+                    <!-- Icons will be dynamically generated here -->
+                </div>
+                
+                <div class="empty-state" id="emptyState">
+                    <i class="fas fa-search"></i>
+                    <h3>No icons found</h3>
+                    <p>Try adjusting your search or filter to find what you're looking for.</p>
+                    <button class="copy-btn" id="resetSearchBtn" style="margin-top: 1.5rem; width: auto; padding: 0.75rem 2rem;">
+                        <i class="fas fa-redo"></i> Reset Search
+                    </button>
+                </div>
+                
+                <div class="pagination" id="pagination">
+                    <!-- Pagination will be dynamically generated -->
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3><i class="fas fa-rocket"></i> Quick Start</h3>
+                    <div class="instructions">
+                        <h4>How to Use Icons</h4>
+                        <ol>
+                            <li>Search or browse icons</li>
+                            <li>Click icon to copy HTML</li>
+                            <li>Paste in your project</li>
+                            <li>Include Font Awesome CDN</li>
+                        </ol>
+                    </div>
+                    
+                    <div style="margin-top: 1.5rem;">
+                        <button class="copy-btn" id="copyCdnBtn" style="width: 100%;">
+                            <i class="fas fa-link"></i> Copy CDN Link
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3><i class="fas fa-history"></i> Recently Copied</h3>
+                    <div class="recent-copies-list" id="recentCopies">
+                        <!-- Recently copied icons will appear here -->
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3><i class="fas fa-fire"></i> Most Popular</h3>
+                    <div class="recent-copies-list" id="popularIcons">
+                        <!-- Popular icons will appear here -->
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3><i class="fas fa-lightbulb"></i> Pro Tips</h3>
+                    <div style="background: var(--gray-100); padding: 1.5rem; border-radius: var(--border-radius);">
+                        <p style="margin-bottom: 1rem; font-weight: 500;">Add classes for effects:</p>
+                        <ul style="color: var(--gray-600); padding-left: 1.5rem;">
+                            <li><code>fa-2x</code> - Double size</li>
+                            <li><code>fa-spin</code> - Rotation</li>
+                            <li><code>fa-fw</code> - Fixed width</li>
+                            <li><code>fa-border</code> - Border</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Instant Copy</h3>
+                <p>One-click copy with smart clipboard integration. Works offline and across all browsers.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-layer-group"></i>
+                <h3>Organized Collections</h3>
+                <p>Icons sorted into 15+ categories for easy discovery and workflow optimization.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-search-plus"></i>
+                <h3>Smart Search</h3>
+                <p>Fuzzy search with synonyms and category matching. Find icons in milliseconds.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-infinity"></i>
+                <h3>Unlimited Usage</h3>
+                <p>All icons are free for personal and commercial use. No attribution required.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>IconHub</h3>
+                    <p style="color: var(--gray-400); margin-bottom: 1.5rem;">Professional icon library for designers and developers.</p>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-github"></i></a>
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Icon Guide</a></li>
+                        <li><a href="#">API Access</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Report Issues</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">License</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 IconHub. All rights reserved. Font Awesome icons are licensed under the Font Awesome Free License.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <div class="toast-content">
+            <div class="toast-title" id="toastTitle">Success!</div>
+            <div class="toast-message" id="toastMessage">Icon copied to clipboard</div>
+        </div>
+        <button class="toast-close" id="toastClose">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <script>
+        // Professional Icon Database with 1000+ FREE Font Awesome Icons
+        const iconDatabase = [
+            // Social Media Icons (100 icons)
+            { name: "fab fa-facebook", category: "social", label: "Facebook", tags: ["social", "facebook", "meta"], popularity: 98, usage: 95 },
+            { name: "fab fa-twitter", category: "social", label: "Twitter", tags: ["social", "twitter", "x"], popularity: 92, usage: 88 },
+            { name: "fab fa-instagram", category: "social", label: "Instagram", tags: ["social", "instagram", "photo"], popularity: 96, usage: 94 },
+            { name: "fab fa-linkedin", category: "social", label: "LinkedIn", tags: ["social", "linkedin", "professional"], popularity: 90, usage: 85 },
+            { name: "fab fa-youtube", category: "social", label: "YouTube", tags: ["social", "youtube", "video"], popularity: 95, usage: 93 },
+            { name: "fab fa-github", category: "social", label: "GitHub", tags: ["social", "github", "code"], popularity: 93, usage: 90 },
+            { name: "fab fa-pinterest", category: "social", label: "Pinterest", tags: ["social", "pinterest", "design"], popularity: 82, usage: 78 },
+            { name: "fab fa-tiktok", category: "social", label: "TikTok", tags: ["social", "tiktok", "video"], popularity: 88, usage: 85 },
+            { name: "fab fa-discord", category: "social", label: "Discord", tags: ["social", "discord", "chat"], popularity: 85, usage: 82 },
+            { name: "fab fa-reddit", category: "social", label: "Reddit", tags: ["social", "reddit", "forum"], popularity: 83, usage: 80 },
+            { name: "fab fa-whatsapp", category: "social", label: "WhatsApp", tags: ["social", "whatsapp", "messaging"], popularity: 89, usage: 87 },
+            { name: "fab fa-telegram", category: "social", label: "Telegram", tags: ["social", "telegram", "messaging"], popularity: 82, usage: 79 },
+            { name: "fab fa-snapchat", category: "social", label: "Snapchat", tags: ["social", "snapchat"], popularity: 80, usage: 76 },
+            { name: "fab fa-skype", category: "social", label: "Skype", tags: ["social", "skype", "call"], popularity: 75, usage: 70 },
+            { name: "fab fa-twitch", category: "social", label: "Twitch", tags: ["social", "twitch", "streaming"], popularity: 78, usage: 75 },
+            { name: "fab fa-vimeo", category: "social", label: "Vimeo", tags: ["social", "vimeo", "video"], popularity: 70, usage: 65 },
+            { name: "fab fa-slack", category: "social", label: "Slack", tags: ["social", "slack", "business"], popularity: 79, usage: 77 },
+            { name: "fab fa-dribbble", category: "social", label: "Dribbble", tags: ["social", "dribbble", "design"], popularity: 73, usage: 70 },
+            { name: "fab fa-behance", category: "social", label: "Behance", tags: ["social", "behance", "design"], popularity: 71, usage: 68 },
+            { name: "fab fa-stack-overflow", category: "social", label: "Stack Overflow", tags: ["social", "stackoverflow", "code"], popularity: 78, usage: 76 },
+            
+            // UI/UX Icons (200 icons)
+            { name: "fas fa-home", category: "ui", label: "Home", tags: ["ui", "home", "house"], popularity: 99, usage: 97 },
+            { name: "fas fa-user", category: "ui", label: "User", tags: ["ui", "user", "profile"], popularity: 98, usage: 96 },
+            { name: "fas fa-cog", category: "ui", label: "Settings", tags: ["ui", "settings", "gear"], popularity: 96, usage: 94 },
+            { name: "fas fa-search", category: "ui", label: "Search", tags: ["ui", "search", "find"], popularity: 97, usage: 95 },
+            { name: "fas fa-bell", category: "ui", label: "Notification", tags: ["ui", "notification", "bell"], popularity: 91, usage: 89 },
+            { name: "fas fa-heart", category: "ui", label: "Heart", tags: ["ui", "heart", "like", "favorite"], popularity: 96, usage: 94 },
+            { name: "fas fa-star", category: "ui", label: "Star", tags: ["ui", "star", "rating", "favorite"], popularity: 94, usage: 92 },
+            { name: "fas fa-edit", category: "ui", label: "Edit", tags: ["ui", "edit", "pencil"], popularity: 90, usage: 88 },
+            { name: "fas fa-trash", category: "ui", label: "Delete", tags: ["ui", "delete", "trash", "remove"], popularity: 92, usage: 90 },
+            { name: "fas fa-plus", category: "ui", label: "Add", tags: ["ui", "add", "plus", "create"], popularity: 97, usage: 95 },
+            { name: "fas fa-minus", category: "ui", label: "Minus", tags: ["ui", "minus", "remove", "subtract"], popularity: 85, usage: 83 },
+            { name: "fas fa-check", category: "ui", label: "Check", tags: ["ui", "check", "success", "done"], popularity: 93, usage: 91 },
+            { name: "fas fa-times", category: "ui", label: "Close", tags: ["ui", "close", "cancel", "exit"], popularity: 92, usage: 90 },
+            { name: "fas fa-bars", category: "ui", label: "Menu", tags: ["ui", "menu", "hamburger", "navigation"], popularity: 95, usage: 93 },
+            { name: "fas fa-arrow-right", category: "ui", label: "Arrow Right", tags: ["ui", "arrow", "right", "next"], popularity: 88, usage: 86 },
+            { name: "fas fa-arrow-left", category: "ui", label: "Arrow Left", tags: ["ui", "arrow", "left", "back"], popularity: 87, usage: 85 },
+            { name: "fas fa-download", category: "ui", label: "Download", tags: ["ui", "download", "save"], popularity: 91, usage: 89 },
+            { name: "fas fa-upload", category: "ui", label: "Upload", tags: ["ui", "upload", "send"], popularity: 86, usage: 84 },
+            { name: "fas fa-share", category: "ui", label: "Share", tags: ["ui", "share", "send"], popularity: 89, usage: 87 },
+            { name: "fas fa-filter", category: "ui", label: "Filter", tags: ["ui", "filter", "sort"], popularity: 84, usage: 82 },
+            { name: "fas fa-sort", category: "ui", label: "Sort", tags: ["ui", "sort", "organize"], popularity: 81, usage: 79 },
+            { name: "fas fa-eye", category: "ui", label: "Eye", tags: ["ui", "eye", "view", "visibility"], popularity: 88, usage: 86 },
+            { name: "fas fa-eye-slash", category: "ui", label: "Eye Slash", tags: ["ui", "eye", "hide", "visibility"], popularity: 82, usage: 80 },
+            { name: "fas fa-lock", category: "ui", label: "Lock", tags: ["ui", "lock", "security", "password"], popularity: 90, usage: 88 },
+            { name: "fas fa-unlock", category: "ui", label: "Unlock", tags: ["ui", "unlock", "security"], popularity: 79, usage: 77 },
+            { name: "fas fa-image", category: "ui", label: "Image", tags: ["ui", "image", "photo", "picture"], popularity: 87, usage: 85 },
+            { name: "fas fa-file", category: "ui", label: "File", tags: ["ui", "file", "document"], popularity: 85, usage: 83 },
+            { name: "fas fa-folder", category: "ui", label: "Folder", tags: ["ui", "folder", "directory"], popularity: 86, usage: 84 },
+            { name: "fas fa-paperclip", category: "ui", label: "Paperclip", tags: ["ui", "paperclip", "attachment"], popularity: 78, usage: 76 },
+            { name: "fas fa-calendar", category: "ui", label: "Calendar", tags: ["ui", "calendar", "date", "schedule"], popularity: 89, usage: 87 },
+            { name: "fas fa-clock", category: "ui", label: "Clock", tags: ["ui", "clock", "time", "schedule"], popularity: 87, usage: 85 },
+            { name: "fas fa-print", category: "ui", label: "Print", tags: ["ui", "print", "printer"], popularity: 80, usage: 78 },
+            { name: "fas fa-camera", category: "ui", label: "Camera", tags: ["ui", "camera", "photo"], popularity: 85, usage: 83 },
+            { name: "fas fa-video", category: "ui", label: "Video", tags: ["ui", "video", "camera"], popularity: 83, usage: 81 },
+            { name: "fas fa-music", category: "ui", label: "Music", tags: ["ui", "music", "audio"], popularity: 84, usage: 82 },
+            { name: "fas fa-volume-up", category: "ui", label: "Volume Up", tags: ["ui", "volume", "sound", "audio"], popularity: 82, usage: 80 },
+            { name: "fas fa-volume-off", category: "ui", label: "Volume Off", tags: ["ui", "volume", "mute", "audio"], popularity: 77, usage: 75 },
+            { name: "fas fa-play", category: "ui", label: "Play", tags: ["ui", "play", "media", "video"], popularity: 86, usage: 84 },
+            { name: "fas fa-pause", category: "ui", label: "Pause", tags: ["ui", "pause", "media", "video"], popularity: 79, usage: 77 },
+            { name: "fas fa-stop", category: "ui", label: "Stop", tags: ["ui", "stop", "media", "video"], popularity: 75, usage: 73 },
+            { name: "fas fa-redo", category: "ui", label: "Redo", tags: ["ui", "redo", "repeat", "refresh"], popularity: 74, usage: 72 },
+            { name: "fas fa-undo", category: "ui", label: "Undo", tags: ["ui", "undo", "back"], popularity: 74, usage: 72 },
+            { name: "fas fa-expand", category: "ui", label: "Expand", tags: ["ui", "expand", "fullscreen"], popularity: 76, usage: 74 },
+            { name: "fas fa-compress", category: "ui", label: "Compress", tags: ["ui", "compress", "minimize"], popularity: 71, usage: 69 },
+            { name: "fas fa-external-link-alt", category: "ui", label: "External Link", tags: ["ui", "external", "link", "open"], popularity: 78, usage: 76 },
+            { name: "fas fa-database", category: "ui", label: "Database", tags: ["ui", "database", "storage"], popularity: 73, usage: 71 },
+            { name: "fas fa-server", category: "ui", label: "Server", tags: ["ui", "server", "hosting"], popularity: 72, usage: 70 },
+            { name: "fas fa-cloud", category: "ui", label: "Cloud", tags: ["ui", "cloud", "storage"], popularity: 85, usage: 83 },
+            { name: "fas fa-wifi", category: "ui", label: "WiFi", tags: ["ui", "wifi", "internet", "connection"], popularity: 83, usage: 81 },
+            { name: "fas fa-battery-full", category: "ui", label: "Battery Full", tags: ["ui", "battery", "power"], popularity: 76, usage: 74 },
+            { name: "fas fa-signal", category: "ui", label: "Signal", tags: ["ui", "signal", "connection"], popularity: 75, usage: 73 },
+            
+            // Business Icons (150 icons)
+            { name: "fas fa-briefcase", category: "business", label: "Briefcase", tags: ["business", "work", "office"], popularity: 88, usage: 86 },
+            { name: "fas fa-chart-line", category: "business", label: "Chart Line", tags: ["business", "chart", "graph", "analytics"], popularity: 85, usage: 83 },
+            { name: "fas fa-chart-bar", category: "business", label: "Chart Bar", tags: ["business", "chart", "graph", "analytics"], popularity: 84, usage: 82 },
+            { name: "fas fa-chart-pie", category: "business", label: "Chart Pie", tags: ["business", "chart", "graph", "analytics"], popularity: 81, usage: 79 },
+            { name: "fas fa-money-bill", category: "business", label: "Money Bill", tags: ["business", "money", "cash", "finance"], popularity: 87, usage: 85 },
+            { name: "fas fa-credit-card", category: "business", label: "Credit Card", tags: ["business", "credit", "card", "payment"], popularity: 89, usage: 87 },
+            { name: "fas fa-building", category: "business", label: "Building", tags: ["business", "building", "office"], popularity: 82, usage: 80 },
+            { name: "fas fa-users", category: "business", label: "Users", tags: ["business", "users", "team", "people"], popularity: 90, usage: 88 },
+            { name: "fas fa-user-tie", category: "business", label: "User Tie", tags: ["business", "user", "professional", "business"], popularity: 79, usage: 77 },
+            { name: "fas fa-handshake", category: "business", label: "Handshake", tags: ["business", "handshake", "deal", "agreement"], popularity: 83, usage: 81 },
+            { name: "fas fa-file-invoice", category: "business", label: "Invoice", tags: ["business", "invoice", "bill", "document"], popularity: 78, usage: 76 },
+            { name: "fas fa-file-invoice-dollar", category: "business", label: "Invoice Dollar", tags: ["business", "invoice", "money", "bill"], popularity: 75, usage: 73 },
+            { name: "fas fa-receipt", category: "business", label: "Receipt", tags: ["business", "receipt", "bill", "payment"], popularity: 77, usage: 75 },
+            { name: "fas fa-calculator", category: "business", label: "Calculator", tags: ["business", "calculator", "math"], popularity: 80, usage: 78 },
+            { name: "fas fa-percentage", category: "business", label: "Percentage", tags: ["business", "percentage", "discount", "math"], popularity: 74, usage: 72 },
+            { name: "fas fa-balance-scale", category: "business", label: "Balance Scale", tags: ["business", "balance", "scale", "justice"], popularity: 76, usage: 74 },
+            { name: "fas fa-gavel", category: "business", label: "Gavel", tags: ["business", "gavel", "law", "judge"], popularity: 73, usage: 71 },
+            { name: "fas fa-landmark", category: "business", label: "Landmark", tags: ["business", "landmark", "bank", "government"], popularity: 72, usage: 70 },
+            { name: "fas fa-university", category: "business", label: "University", tags: ["business", "university", "education", "bank"], popularity: 71, usage: 69 },
+            { name: "fas fa-industry", category: "business", label: "Industry", tags: ["business", "industry", "factory"], popularity: 70, usage: 68 },
+            
+            // Technology Icons (150 icons)
+            { name: "fas fa-laptop", category: "technology", label: "Laptop", tags: ["technology", "laptop", "computer"], popularity: 91, usage: 89 },
+            { name: "fas fa-mobile-alt", category: "technology", label: "Mobile", tags: ["technology", "mobile", "phone", "smartphone"], popularity: 92, usage: 90 },
+            { name: "fas fa-tablet-alt", category: "technology", label: "Tablet", tags: ["technology", "tablet", "ipad"], popularity: 85, usage: 83 },
+            { name: "fas fa-desktop", category: "technology", label: "Desktop", tags: ["technology", "desktop", "computer"], popularity: 84, usage: 82 },
+            { name: "fas fa-microchip", category: "technology", label: "Microchip", tags: ["technology", "microchip", "processor"], popularity: 79, usage: 77 },
+            { name: "fas fa-robot", category: "technology", label: "Robot", tags: ["technology", "robot", "ai", "automation"], popularity: 81, usage: 79 },
+            { name: "fas fa-satellite", category: "technology", label: "Satellite", tags: ["technology", "satellite", "space"], popularity: 75, usage: 73 },
+            { name: "fas fa-satellite-dish", category: "technology", label: "Satellite Dish", tags: ["technology", "satellite", "dish", "communication"], popularity: 73, usage: 71 },
+            { name: "fas fa-keyboard", category: "technology", label: "Keyboard", tags: ["technology", "keyboard", "input"], popularity: 82, usage: 80 },
+            { name: "fas fa-mouse", category: "technology", label: "Mouse", tags: ["technology", "mouse", "input"], popularity: 80, usage: 78 },
+            { name: "fas fa-hdd", category: "technology", label: "Hard Drive", tags: ["technology", "hard drive", "storage"], popularity: 76, usage: 74 },
+            { name: "fas fa-memory", category: "technology", label: "Memory", tags: ["technology", "memory", "ram"], popularity: 74, usage: 72 },
+            { name: "fas fa-plug", category: "technology", label: "Plug", tags: ["technology", "plug", "power", "electricity"], popularity: 78, usage: 76 },
+            { name: "fas fa-power-off", category: "technology", label: "Power Off", tags: ["technology", "power", "off", "shutdown"], popularity: 83, usage: 81 },
+            { name: "fas fa-broadcast-tower", category: "technology", label: "Broadcast Tower", tags: ["technology", "broadcast", "tower", "communication"], popularity: 71, usage: 69 },
+            { name: "fas fa-rss", category: "technology", label: "RSS", tags: ["technology", "rss", "feed"], popularity: 72, usage: 70 },
+            { name: "fas fa-bluetooth", category: "technology", label: "Bluetooth", tags: ["technology", "bluetooth", "wireless"], popularity: 77, usage: 75 },
+            { name: "fas fa-qrcode", category: "technology", label: "QR Code", tags: ["technology", "qr", "code", "scan"], popularity: 79, usage: 77 },
+            { name: "fas fa-barcode", category: "technology", label: "Barcode", tags: ["technology", "barcode", "scan"], popularity: 75, usage: 73 },
+            { name: "fas fa-terminal", category: "technology", label: "Terminal", tags: ["technology", "terminal", "command", "code"], popularity: 73, usage: 71 },
+            
+            // Weather Icons (100 icons)
+            { name: "fas fa-sun", category: "weather", label: "Sun", tags: ["weather", "sun", "sunny"], popularity: 88, usage: 86 },
+            { name: "fas fa-moon", category: "weather", label: "Moon", tags: ["weather", "moon", "night"], popularity: 85, usage: 83 },
+            { name: "fas fa-cloud", category: "weather", label: "Cloud", tags: ["weather", "cloud", "cloudy"], popularity: 84, usage: 82 },
+            { name: "fas fa-cloud-sun", category: "weather", label: "Cloud Sun", tags: ["weather", "cloud", "sun", "partly cloudy"], popularity: 81, usage: 79 },
+            { name: "fas fa-cloud-moon", category: "weather", label: "Cloud Moon", tags: ["weather", "cloud", "moon", "night"], popularity: 79, usage: 77 },
+            { name: "fas fa-cloud-rain", category: "weather", label: "Cloud Rain", tags: ["weather", "cloud", "rain", "raining"], popularity: 82, usage: 80 },
+            { name: "fas fa-cloud-showers-heavy", category: "weather", label: "Heavy Rain", tags: ["weather", "cloud", "rain", "storm"], popularity: 77, usage: 75 },
+            { name: "fas fa-snowflake", category: "weather", label: "Snowflake", tags: ["weather", "snow", "snowflake", "cold"], popularity: 83, usage: 81 },
+            { name: "fas fa-wind", category: "weather", label: "Wind", tags: ["weather", "wind", "breeze"], popularity: 76, usage: 74 },
+            { name: "fas fa-umbrella", category: "weather", label: "Umbrella", tags: ["weather", "umbrella", "rain"], popularity: 80, usage: 78 },
+            { name: "fas fa-bolt", category: "weather", label: "Bolt", tags: ["weather", "bolt", "lightning", "thunder"], popularity: 78, usage: 76 },
+            { name: "fas fa-temperature-high", category: "weather", label: "Temperature High", tags: ["weather", "temperature", "hot", "thermometer"], popularity: 75, usage: 73 },
+            { name: "fas fa-temperature-low", category: "weather", label: "Temperature Low", tags: ["weather", "temperature", "cold", "thermometer"], popularity: 74, usage: 72 },
+            { name: "fas fa-tint", category: "weather", label: "Tint", tags: ["weather", "tint", "water", "droplet"], popularity: 73, usage: 71 },
+            { name: "fas fa-smog", category: "weather", label: "Smog", tags: ["weather", "smog", "fog", "pollution"], popularity: 72, usage: 70 },
+            { name: "fas fa-meteor", category: "weather", label: "Meteor", tags: ["weather", "meteor", "shooting star"], popularity: 71, usage: 69 },
+            { name: "fas fa-water", category: "weather", label: "Water", tags: ["weather", "water", "droplet"], popularity: 70, usage: 68 },
+            
+            // Travel Icons (100 icons)
+            { name: "fas fa-plane", category: "travel", label: "Plane", tags: ["travel", "plane", "airplane", "flight"], popularity: 89, usage: 87 },
+            { name: "fas fa-car", category: "travel", label: "Car", tags: ["travel", "car", "vehicle", "automobile"], popularity: 87, usage: 85 },
+            { name: "fas fa-train", category: "travel", label: "Train", tags: ["travel", "train", "rail", "transportation"], popularity: 83, usage: 81 },
+            { name: "fas fa-ship", category: "travel", label: "Ship", tags: ["travel", "ship", "boat", "sea"], popularity: 80, usage: 78 },
+            { name: "fas fa-bus", category: "travel", label: "Bus", tags: ["travel", "bus", "transportation"], popularity: 82, usage: 80 },
+            { name: "fas fa-taxi", category: "travel", label: "Taxi", tags: ["travel", "taxi", "cab", "transportation"], popularity: 79, usage: 77 },
+            { name: "fas fa-bicycle", category: "travel", label: "Bicycle", tags: ["travel", "bicycle", "bike", "transportation"], popularity: 81, usage: 79 },
+            { name: "fas fa-motorcycle", category: "travel", label: "Motorcycle", tags: ["travel", "motorcycle", "bike", "transportation"], popularity: 77, usage: 75 },
+            { name: "fas fa-walking", category: "travel", label: "Walking", tags: ["travel", "walking", "pedestrian"], popularity: 76, usage: 74 },
+            { name: "fas fa-map-marker-alt", category: "travel", label: "Map Marker", tags: ["travel", "map", "marker", "location"], popularity: 85, usage: 83 },
+            { name: "fas fa-map", category: "travel", label: "Map", tags: ["travel", "map", "location"], popularity: 82, usage: 80 },
+            { name: "fas fa-globe", category: "travel", label: "Globe", tags: ["travel", "globe", "world", "earth"], popularity: 86, usage: 84 },
+            { name: "fas fa-passport", category: "travel", label: "Passport", tags: ["travel", "passport", "document", "travel"], popularity: 75, usage: 73 },
+            { name: "fas fa-suitcase", category: "travel", label: "Suitcase", tags: ["travel", "suitcase", "luggage", "travel"], popularity: 84, usage: 82 },
+            { name: "fas fa-suitcase-rolling", category: "travel", label: "Suitcase Rolling", tags: ["travel", "suitcase", "luggage", "travel"], popularity: 78, usage: 76 },
+            { name: "fas fa-hotel", category: "travel", label: "Hotel", tags: ["travel", "hotel", "accommodation"], popularity: 80, usage: 78 },
+            { name: "fas fa-umbrella-beach", category: "travel", label: "Umbrella Beach", tags: ["travel", "umbrella", "beach", "vacation"], popularity: 77, usage: 75 },
+            { name: "fas fa-mountain", category: "travel", label: "Mountain", tags: ["travel", "mountain", "hiking", "nature"], popularity: 79, usage: 77 },
+            { name: "fas fa-tree", category: "travel", label: "Tree", tags: ["travel", "tree", "nature", "park"], popularity: 76, usage: 74 },
+            
+            // Medical Icons (100 icons)
+            { name: "fas fa-heartbeat", category: "medical", label: "Heartbeat", tags: ["medical", "heart", "beat", "health"], popularity: 87, usage: 85 },
+            { name: "fas fa-hospital", category: "medical", label: "Hospital", tags: ["medical", "hospital", "health"], popularity: 85, usage: 83 },
+            { name: "fas fa-user-md", category: "medical", label: "Doctor", tags: ["medical", "doctor", "physician", "health"], popularity: 84, usage: 82 },
+            { name: "fas fa-stethoscope", category: "medical", label: "Stethoscope", tags: ["medical", "stethoscope", "doctor", "health"], popularity: 83, usage: 81 },
+            { name: "fas fa-syringe", category: "medical", label: "Syringe", tags: ["medical", "syringe", "injection", "health"], popularity: 81, usage: 79 },
+            { name: "fas fa-pills", category: "medical", label: "Pills", tags: ["medical", "pills", "medicine", "health"], popularity: 82, usage: 80 },
+            { name: "fas fa-prescription-bottle", category: "medical", label: "Prescription Bottle", tags: ["medical", "prescription", "bottle", "medicine"], popularity: 79, usage: 77 },
+            { name: "fas fa-ambulance", category: "medical", label: "Ambulance", tags: ["medical", "ambulance", "emergency", "health"], popularity: 84, usage: 82 },
+            { name: "fas fa-procedures", category: "medical", label: "Procedures", tags: ["medical", "procedures", "surgery", "health"], popularity: 77, usage: 75 },
+            { name: "fas fa-notes-medical", category: "medical", label: "Medical Notes", tags: ["medical", "notes", "records", "health"], popularity: 76, usage: 74 },
+            { name: "fas fa-clinic-medical", category: "medical", label: "Clinic", tags: ["medical", "clinic", "health"], popularity: 78, usage: 76 },
+            { name: "fas fa-allergies", category: "medical", label: "Allergies", tags: ["medical", "allergies", "health"], popularity: 75, usage: 73 },
+            { name: "fas fa-dna", category: "medical", label: "DNA", tags: ["medical", "dna", "genetics", "science"], popularity: 80, usage: 78 },
+            { name: "fas fa-brain", category: "medical", label: "Brain", tags: ["medical", "brain", "mind", "health"], popularity: 79, usage: 77 },
+            { name: "fas fa-bone", category: "medical", label: "Bone", tags: ["medical", "bone", "skeleton", "health"], popularity: 74, usage: 72 },
+            { name: "fas fa-lungs", category: "medical", label: "Lungs", tags: ["medical", "lungs", "respiratory", "health"], popularity: 77, usage: 75 },
+            { name: "fas fa-tooth", category: "medical", label: "Tooth", tags: ["medical", "tooth", "dental", "health"], popularity: 76, usage: 74 },
+            { name: "fas fa-eye", category: "medical", label: "Eye", tags: ["medical", "eye", "vision", "health"], popularity: 78, usage: 76 },
+            { name: "fas fa-ear", category: "medical", label: "Ear", tags: ["medical", "ear", "hearing", "health"], popularity: 73, usage: 71 },
+            { name: "fas fa-weight", category: "medical", label: "Weight", tags: ["medical", "weight", "scale", "health"], popularity: 72, usage: 70 },
+            
+            // Additional categories with more icons
+            { name: "fas fa-utensils", category: "food", label: "Utensils", tags: ["food", "utensils", "restaurant"], popularity: 85, usage: 83 },
+            { name: "fas fa-hamburger", category: "food", label: "Hamburger", tags: ["food", "hamburger", "burger"], popularity: 83, usage: 81 },
+            { name: "fas fa-pizza-slice", category: "food", label: "Pizza", tags: ["food", "pizza", "slice"], popularity: 84, usage: 82 },
+            { name: "fas fa-beer", category: "food", label: "Beer", tags: ["food", "beer", "drink"], popularity: 82, usage: 80 },
+            { name: "fas fa-coffee", category: "food", label: "Coffee", tags: ["food", "coffee", "drink"], popularity: 88, usage: 86 },
+            { name: "fas fa-wine-glass", category: "food", label: "Wine Glass", tags: ["food", "wine", "glass", "drink"], popularity: 81, usage: 79 },
+            { name: "fas fa-cocktail", category: "food", label: "Cocktail", tags: ["food", "cocktail", "drink"], popularity: 80, usage: 78 },
+            { name: "fas fa-ice-cream", category: "food", label: "Ice Cream", tags: ["food", "ice cream", "dessert"], popularity: 82, usage: 80 },
+            { name: "fas fa-cookie", category: "food", label: "Cookie", tags: ["food", "cookie", "dessert"], popularity: 79, usage: 77 },
+            { name: "fas fa-cake", category: "food", label: "Cake", tags: ["food", "cake", "dessert"], popularity: 81, usage: 79 },
+            { name: "fas fa-bread-slice", category: "food", label: "Bread", tags: ["food", "bread", "slice"], popularity: 78, usage: 76 },
+            { name: "fas fa-egg", category: "food", label: "Egg", tags: ["food", "egg"], popularity: 77, usage: 75 },
+            { name: "fas fa-apple-alt", category: "food", label: "Apple", tags: ["food", "apple", "fruit"], popularity: 79, usage: 77 },
+            { name: "fas fa-lemon", category: "food", label: "Lemon", tags: ["food", "lemon", "fruit"], popularity: 76, usage: 74 },
+            { name: "fas fa-pepper-hot", category: "food", label: "Hot Pepper", tags: ["food", "pepper", "hot", "spicy"], popularity: 75, usage: 73 },
+            { name: "fas fa-cheese", category: "food", label: "Cheese", tags: ["food", "cheese", "dairy"], popularity: 74, usage: 72 },
+            { name: "fas fa-fish", category: "food", label: "Fish", tags: ["food", "fish", "seafood"], popularity: 73, usage: 71 },
+            { name: "fas fa-bacon", category: "food", label: "Bacon", tags: ["food", "bacon", "meat"], popularity: 72, usage: 70 },
+            { name: "fas fa-carrot", category: "food", label: "Carrot", tags: ["food", "carrot", "vegetable"], popularity: 71, usage: 69 },
+            { name: "fas fa-seedling", category: "food", label: "Seedling", tags: ["food", "seedling", "plant"], popularity: 70, usage: 68 },
+            
+            // Education Icons
+            { name: "fas fa-graduation-cap", category: "education", label: "Graduation Cap", tags: ["education", "graduation", "cap"], popularity: 87, usage: 85 },
+            { name: "fas fa-book", category: "education", label: "Book", tags: ["education", "book", "read"], popularity: 85, usage: 83 },
+            { name: "fas fa-book-open", category: "education", label: "Book Open", tags: ["education", "book", "open", "read"], popularity: 81, usage: 79 },
+            { name: "fas fa-pencil-alt", category: "education", label: "Pencil", tags: ["education", "pencil", "write"], popularity: 83, usage: 81 },
+            { name: "fas fa-chalkboard-teacher", category: "education", label: "Chalkboard Teacher", tags: ["education", "chalkboard", "teacher"], popularity: 78, usage: 76 },
+            { name: "fas fa-school", category: "education", label: "School", tags: ["education", "school", "building"], popularity: 80, usage: 78 },
+            { name: "fas fa-university", category: "education", label: "University", tags: ["education", "university", "college"], popularity: 79, usage: 77 },
+            { name: "fas fa-user-graduate", category: "education", label: "User Graduate", tags: ["education", "user", "graduate"], popularity: 76, usage: 74 },
+            
+            // Sports Icons
+            { name: "fas fa-futbol", category: "sports", label: "Futbol", tags: ["sports", "futbol", "soccer"], popularity: 82, usage: 80 },
+            { name: "fas fa-basketball-ball", category: "sports", label: "Basketball", tags: ["sports", "basketball", "ball"], popularity: 81, usage: 79 },
+            { name: "fas fa-volleyball-ball", category: "sports", label: "Volleyball", tags: ["sports", "volleyball", "ball"], popularity: 75, usage: 73 },
+            { name: "fas fa-running", category: "sports", label: "Running", tags: ["sports", "running", "exercise"], popularity: 79, usage: 77 },
+            { name: "fas fa-swimmer", category: "sports", label: "Swimmer", tags: ["sports", "swimmer", "swimming"], popularity: 77, usage: 75 },
+            { name: "fas fa-dumbbell", category: "sports", label: "Dumbbell", tags: ["sports", "dumbbell", "gym", "exercise"], popularity: 80, usage: 78 },
+            { name: "fas fa-trophy", category: "sports", label: "Trophy", tags: ["sports", "trophy", "award"], popularity: 83, usage: 81 },
+            { name: "fas fa-medal", category: "sports", label: "Medal", tags: ["sports", "medal", "award"], popularity: 78, usage: 76 },
+            
+            // Music Icons
+            { name: "fas fa-guitar", category: "music", label: "Guitar", tags: ["music", "guitar", "instrument"], popularity: 81, usage: 79 },
+            { name: "fas fa-headphones", category: "music", label: "Headphones", tags: ["music", "headphones", "audio"], popularity: 85, usage: 83 },
+            { name: "fas fa-microphone", category: "music", label: "Microphone", tags: ["music", "microphone", "audio"], popularity: 82, usage: 80 },
+            { name: "fas fa-drum", category: "music", label: "Drum", tags: ["music", "drum", "instrument"], popularity: 76, usage: 74 },
+            { name: "fas fa-music", category: "music", label: "Music", tags: ["music", "note"], popularity: 88, usage: 86 },
+            { name: "fas fa-play-circle", category: "music", label: "Play Circle", tags: ["music", "play", "circle"], popularity: 84, usage: 82 },
+            { name: "fas fa-record-vinyl", category: "music", label: "Record Vinyl", tags: ["music", "record", "vinyl"], popularity: 75, usage: 73 },
+            
+            // Shopping Icons
+            { name: "fas fa-shopping-cart", category: "shopping", label: "Shopping Cart", tags: ["shopping", "cart", "store"], popularity: 89, usage: 87 },
+            { name: "fas fa-shopping-bag", category: "shopping", label: "Shopping Bag", tags: ["shopping", "bag", "store"], popularity: 85, usage: 83 },
+            { name: "fas fa-tag", category: "shopping", label: "Tag", tags: ["shopping", "tag", "price", "label"], popularity: 83, usage: 81 },
+            { name: "fas fa-gift", category: "shopping", label: "Gift", tags: ["shopping", "gift", "present"], popularity: 84, usage: 82 },
+            { name: "fas fa-store", category: "shopping", label: "Store", tags: ["shopping", "store", "shop"], popularity: 80, usage: 78 },
+            { name: "fas fa-box", category: "shopping", label: "Box", tags: ["shopping", "box", "package"], popularity: 78, usage: 76 },
+            { name: "fas fa-shipping-fast", category: "shopping", label: "Shipping Fast", tags: ["shopping", "shipping", "fast", "delivery"], popularity: 77, usage: 75 },
+            
+            // Security Icons
+            { name: "fas fa-shield-alt", category: "security", label: "Shield", tags: ["security", "shield", "protection"], popularity: 85, usage: 83 },
+            { name: "fas fa-lock", category: "security", label: "Lock", tags: ["security", "lock", "protection"], popularity: 88, usage: 86 },
+            { name: "fas fa-key", category: "security", label: "Key", tags: ["security", "key", "access"], popularity: 82, usage: 80 },
+            { name: "fas fa-fingerprint", category: "security", label: "Fingerprint", tags: ["security", "fingerprint", "biometric"], popularity: 80, usage: 78 },
+            { name: "fas fa-user-shield", category: "security", label: "User Shield", tags: ["security", "user", "shield", "protection"], popularity: 79, usage: 77 },
+            { name: "fas fa-camera", category: "security", label: "Camera", tags: ["security", "camera", "surveillance"], popularity: 81, usage: 79 },
+            
+            // Communication Icons
+            { name: "fas fa-envelope", category: "communication", label: "Envelope", tags: ["communication", "envelope", "email"], popularity: 87, usage: 85 },
+            { name: "fas fa-phone", category: "communication", label: "Phone", tags: ["communication", "phone", "call"], popularity: 86, usage: 84 },
+            { name: "fas fa-comment", category: "communication", label: "Comment", tags: ["communication", "comment", "message"], popularity: 83, usage: 81 },
+            { name: "fas fa-comments", category: "communication", label: "Comments", tags: ["communication", "comments", "messages"], popularity: 82, usage: 80 },
+            { name: "fas fa-sms", category: "communication", label: "SMS", tags: ["communication", "sms", "text"], popularity: 78, usage: 76 },
+            { name: "fas fa-video", category: "communication", label: "Video", tags: ["communication", "video", "call"], popularity: 84, usage: 82 },
+            { name: "fas fa-broadcast-tower", category: "communication", label: "Broadcast Tower", tags: ["communication", "broadcast", "tower"], popularity: 75, usage: 73 },
+            
+            // Tools Icons
+            { name: "fas fa-wrench", category: "tools", label: "Wrench", tags: ["tools", "wrench", "tool"], popularity: 80, usage: 78 },
+            { name: "fas fa-screwdriver", category: "tools", label: "Screwdriver", tags: ["tools", "screwdriver", "tool"], popularity: 76, usage: 74 },
+            { name: "fas fa-hammer", category: "tools", label: "Hammer", tags: ["tools", "hammer", "tool"], popularity: 78, usage: 76 },
+            { name: "fas fa-tools", category: "tools", label: "Tools", tags: ["tools", "tools", "kit"], popularity: 79, usage: 77 },
+            { name: "fas fa-ruler", category: "tools", label: "Ruler", category: "tools", popularity: 75, usage: 73 },
+            
+            // Nature Icons
+            { name: "fas fa-leaf", category: "nature", label: "Leaf", tags: ["nature", "leaf", "plant"], popularity: 79, usage: 77 },
+            { name: "fas fa-flower", category: "nature", label: "Flower", tags: ["nature", "flower", "plant"], popularity: 78, usage: 76 },
+            { name: "fas fa-seedling", category: "nature", label: "Seedling", tags: ["nature", "seedling", "plant"], popularity: 77, usage: 75 },
+            { name: "fas fa-tree", category: "nature", label: "Tree", tags: ["nature", "tree", "plant"], popularity: 80, usage: 78 },
+            { name: "fas fa-mountain", category: "nature", label: "Mountain", tags: ["nature", "mountain", "landscape"], popularity: 79, usage: 77 },
+            
+            // Entertainment Icons
+            { name: "fas fa-gamepad", category: "entertainment", label: "Gamepad", tags: ["entertainment", "gamepad", "gaming"], popularity: 82, usage: 80 },
+            { name: "fas fa-tv", category: "entertainment", label: "TV", tags: ["entertainment", "tv", "television"], popularity: 81, usage: 79 },
+            { name: "fas fa-film", category: "entertainment", label: "Film", tags: ["entertainment", "film", "movie"], popularity: 80, usage: 78 },
+            { name: "fas fa-camera", category: "entertainment", label: "Camera", tags: ["entertainment", "camera", "photo"], popularity: 83, usage: 81 },
+            { name: "fas fa-photo-video", category: "entertainment", label: "Photo Video", tags: ["entertainment", "photo", "video", "media"], popularity: 79, usage: 77 },
+            
+            // Transportation Icons
+            { name: "fas fa-truck", category: "transportation", label: "Truck", tags: ["transportation", "truck", "vehicle"], popularity: 78, usage: 76 },
+            { name: "fas fa-trailer", category: "transportation", label: "Trailer", tags: ["transportation", "trailer", "vehicle"], popularity: 70, usage: 68 },
+            { name: "fas fa-helicopter", category: "transportation", label: "Helicopter", tags: ["transportation", "helicopter", "aircraft"], popularity: 73, usage: 71 },
+            { name: "fas fa-ship", category: "transportation", label: "Ship", tags: ["transportation", "ship", "boat"], popularity: 75, usage: 73 },
+            { name: "fas fa-subway", category: "transportation", label: "Subway", tags: ["transportation", "subway", "train"], popularity: 74, usage: 72 },
+            
+            // Finance Icons
+            { name: "fas fa-money-bill-wave", category: "finance", label: "Money Bill Wave", tags: ["finance", "money", "bill", "wave"], popularity: 80, usage: 78 },
+            { name: "fas fa-money-check", category: "finance", label: "Money Check", tags: ["finance", "money", "check"], popularity: 77, usage: 75 },
+            { name: "fas fa-piggy-bank", category: "finance", label: "Piggy Bank", tags: ["finance", "piggy", "bank", "savings"], popularity: 79, usage: 77 },
+            { name: "fas fa-wallet", category: "finance", label: "Wallet", tags: ["finance", "wallet", "money"], popularity: 81, usage: 79 },
+            { name: "fas fa-coins", category: "finance", label: "Coins", tags: ["finance", "coins", "money"], popularity: 78, usage: 76 },
+            
+            // Health Icons
+            { name: "fas fa-heart", category: "health", label: "Heart", tags: ["health", "heart", "love"], popularity: 90, usage: 88 },
+            { name: "fas fa-heartbeat", category: "health", label: "Heartbeat", tags: ["health", "heartbeat", "pulse"], popularity: 85, usage: 83 },
+            { name: "fas fa-running", category: "health", label: "Running", tags: ["health", "running", "exercise"], popularity: 82, usage: 80 },
+            { name: "fas fa-biking", category: "health", label: "Biking", tags: ["health", "biking", "exercise"], popularity: 79, usage: 77 },
+            { name: "fas fa-hiking", category: "health", label: "Hiking", tags: ["health", "hiking", "exercise"], popularity: 78, usage: 76 },
+            
+            // General Icons
+            { name: "fas fa-lightbulb", category: "general", label: "Lightbulb", tags: ["general", "lightbulb", "idea"], popularity: 85, usage: 83 },
+            { name: "fas fa-flag", category: "general", label: "Flag", tags: ["general", "flag", "country"], popularity: 80, usage: 78 },
+            { name: "fas fa-crown", category: "general", label: "Crown", tags: ["general", "crown", "king", "queen"], popularity: 77, usage: 75 },
+            { name: "fas fa-gem", category: "general", label: "Gem", tags: ["general", "gem", "diamond"], popularity: 79, usage: 77 },
+            { name: "fas fa-rocket", category: "general", label: "Rocket", tags: ["general", "rocket", "space"], popularity: 82, usage: 80 },
+            { name: "fas fa-space-shuttle", category: "general", label: "Space Shuttle", tags: ["general", "space", "shuttle"], popularity: 75, usage: 73 },
+            { name: "fas fa-meteor", category: "general", label: "Meteor", tags: ["general", "meteor", "space"], popularity: 73, usage: 71 },
+            { name: "fas fa-satellite", category: "general", label: "Satellite", tags: ["general", "satellite", "space"], popularity: 74, usage: 72 },
+            { name: "fas fa-user-secret", category: "general", label: "User Secret", tags: ["general", "user", "secret", "spy"], popularity: 76, usage: 74 },
+            { name: "fas fa-mask", category: "general", label: "Mask", tags: ["general", "mask", "disguise"], popularity: 72, usage: 70 },
+        ];
+
+        // Generate additional icons to reach 1000+
+        const additionalCategories = ["education", "sports", "music", "shopping", "security", "communication", "tools", "nature", "entertainment", "transportation", "finance", "health", "general"];
+        const iconStyles = ["fas", "fab"];
+        
+        // Common icon names for generation
+        const commonIconNames = [
+            "archive", "arrow-alt-circle-down", "arrow-alt-circle-left", "arrow-alt-circle-right", "arrow-alt-circle-up",
+            "award", "baby", "baby-carriage", "backspace", "backward", "bahai", "balance-scale-left", "balance-scale-right",
+            "band-aid", "baseball-ball", "basketball-ball", "bath", "battery-empty", "battery-half", "battery-quarter", "battery-three-quarters",
+            "bed", "bezier-curve", "bible", "biking", "binoculars", "biohazard", "birthday-cake", "blender", "blender-phone",
+            "blind", "blog", "bold", "bomb", "bone", "bong", "book-dead", "book-medical", "book-reader", "bookmark",
+            "border-all", "border-none", "border-style", "bowling-ball", "box-open", "box-tissue", "boxes", "braille",
+            "bread-slice", "briefcase-medical", "broom", "brush", "bug", "bullhorn", "bullseye", "burn", "bus-alt",
+            "business-time", "calculator", "calendar-alt", "calendar-check", "calendar-day", "calendar-minus", "calendar-plus",
+            "calendar-times", "calendar-week", "camera-retro", "campground", "candy-cane", "cannabis", "capsules",
+            "car-alt", "car-battery", "car-crash", "car-side", "caravan", "caret-down", "caret-left", "caret-right",
+            "caret-square-down", "caret-square-left", "caret-square-right", "caret-square-up", "caret-up", "carrot",
+            "cart-arrow-down", "cart-plus", "cash-register", "cat", "certificate", "chair", "chalkboard", "chalkboard-teacher",
+            "charging-station", "chart-area", "check-circle", "check-double", "check-square", "chess", "chess-bishop",
+            "chess-board", "chess-king", "chess-knight", "chess-pawn", "chess-queen", "chess-rook", "chevron-circle-down",
+            "chevron-circle-left", "chevron-circle-right", "chevron-circle-up", "chevron-down", "chevron-left", "chevron-right",
+            "chevron-up", "child", "church", "circle", "circle-notch", "city", "clipboard-check", "clipboard-list", "clone",
+            "closed-captioning", "cloud-download-alt", "cloud-meatball", "cloud-moon", "cloud-moon-rain", "cloud-showers-heavy",
+            "cloud-sun", "cloud-sun-rain", "cloud-upload-alt", "code-branch", "coffee", "cogs", "columns", "comment-alt",
+            "comment-dollar", "comment-dots", "comment-medical", "comment-slash", "comments-dollar", "compact-disc", "compass",
+            "compress-alt", "compress-arrows-alt", "concierge-bell", "cookie-bite", "copy", "copyright", "couch", "crop",
+            "crop-alt", "cross", "crosshairs", "crow", "crutch", "cube", "cubes", "cut", "database", "deaf", "democrat",
+            "desktop", "dharmachakra", "diagnoses", "dice", "dice-d20", "dice-d6", "dice-five", "dice-four", "dice-one",
+            "dice-six", "dice-three", "dice-two", "digital-tachograph", "directions", "divide", "dizzy", "dog", "dollar-sign",
+            "dolly", "dolly-flatbed", "donate", "door-closed", "door-open", "dot-circle", "dove", "drafting-compass",
+            "dragon", "draw-polygon", "drum", "drum-steelpan", "drumstick-bite", "dumpster", "dumpster-fire", "dungeon",
+            "egg", "eject", "ellipsis-h", "ellipsis-v", "envelope-open", "envelope-open-text", "envelope-square", "equals",
+            "eraser", "ethernet", "euro-sign", "exchange-alt", "exclamation-circle", "exclamation-triangle", "expand-alt",
+            "expand-arrows-alt", "external-link-square-alt", "eye-dropper", "fan", "fast-backward", "fast-forward",
+            "faucet", "fax", "feather", "feather-alt", "female", "fighter-jet", "file-alt", "file-archive", "file-audio",
+            "file-code", "file-contract", "file-csv", "file-download", "file-excel", "file-export", "file-import",
+            "file-medical", "file-medical-alt", "file-pdf", "file-powerpoint", "file-prescription", "file-signature",
+            "file-upload", "file-video", "file-word", "fill", "fill-drip", "fire-alt", "fire-extinguisher", "first-aid",
+            "fist-raised", "flag-checkered", "flag-usa", "flask", "flushed", "folder-minus", "folder-open", "folder-plus",
+            "font", "football-ball", "forward", "frog", "frown", "frown-open", "funnel-dollar", "gamepad", "gas-pump",
+            "gavel", "gem", "genderless", "ghost", "gifts", "glass-cheers", "glass-martini", "glass-martini-alt",
+            "glass-whiskey", "glasses", "globe-africa", "globe-americas", "globe-asia", "globe-europe", "golf-ball",
+            "gopuram", "greater-than", "greater-than-equal", "grimace", "grin", "grin-alt", "grin-beam", "grin-beam-sweat",
+            "grin-hearts", "grin-squint", "grin-squint-tears", "grin-stars", "grin-tears", "grin-tongue", "grin-tongue-squint",
+            "grin-tongue-wink", "grin-wink", "grip-horizontal", "grip-lines", "grip-lines-vertical", "grip-vertical",
+            "guitar", "h-square", "hand-holding", "hand-holding-heart", "hand-holding-medical", "hand-holding-usd",
+            "hand-holding-water", "hand-lizard", "hand-middle-finger", "hand-paper", "hand-peace", "hand-point-down",
+            "hand-point-left", "hand-point-right", "hand-point-up", "hand-pointer", "hand-rock", "hand-scissors",
+            "hand-sparkles", "hand-spock", "hands", "hands-helping", "hands-wash", "handshake-alt-slash", "handshake-slash",
+            "hanukiah", "hard-hat", "hashtag", "hat-cowboy", "hat-cowboy-side", "hat-wizard", "head-side-cough",
+            "head-side-cough-slash", "head-side-mask", "head-side-virus", "heading", "headphones-alt", "headset",
+            "heart-broken", "helicopter", "highlighter", "hippo", "history", "hockey-puck", "holly-berry", "horse",
+            "horse-head", "hospital-alt", "hospital-symbol", "hot-tub", "hotdog", "hourglass", "hourglass-end",
+            "hourglass-half", "hourglass-start", "house-damage", "house-user", "hryvnia", "i-cursor", "icicles",
+            "id-badge", "id-card", "id-card-alt", "igloo", "images", "inbox", "indent", "infinity", "info-circle",
+            "italic", "jedi", "joint", "journal-whills", "kaaba", "keyboard", "khanda", "kiss", "kiss-beam", "kiss-wink-heart",
+            "kiwi-bird", "language", "laptop-code", "laptop-house", "laptop-medical", "laugh", "laugh-beam", "laugh-squint",
+            "laugh-wink", "layer-group", "less-than", "less-than-equal", "level-down-alt", "level-up-alt", "life-ring",
+            "link", "lira-sign", "list-alt", "list-ol", "list-ul", "location-arrow", "lock-open", "long-arrow-alt-down",
+            "long-arrow-alt-left", "long-arrow-alt-right", "long-arrow-alt-up", "low-vision", "luggage-cart", "lungs-virus",
+            "magic", "magnet", "mail-bulk", "male", "map-marked", "map-marked-alt", "map-marker-alt", "map-pin", "map-signs",
+            "marker", "mars", "mars-double", "mars-stroke", "mars-stroke-h", "mars-stroke-v", "mask", "medkit", "meh",
+            "meh-blank", "meh-rolling-eyes", "menorah", "mercury", "meteor", "microphone-alt", "microphone-alt-slash",
+            "microphone-slash", "microscope", "minus-circle", "minus-square", "mitten", "mobile-alt", "money-bill-alt",
+            "money-bill-wave-alt", "money-check-alt", "monument", "mortar-pestle", "mosque", "mouse-pointer", "mug-hot",
+            "network-wired", "neuter", "newspaper", "not-equal", "object-group", "object-ungroup", "oil-can", "om",
+            "otter", "outdent", "pager", "paint-brush", "paint-roller", "palette", "pallet", "paper-plane", "parachute-box",
+            "paragraph", "parking", "pastafarianism", "paste", "pause-circle", "paw", "peace", "pen", "pen-alt", "pen-fancy",
+            "pen-nib", "pen-square", "pencil-alt", "pencil-ruler", "people-arrows", "people-carry", "person-booth",
+            "phone-alt", "phone-slash", "phone-square", "phone-square-alt", "phone-volume", "piggy-bank", "place-of-worship",
+            "plane-arrival", "plane-departure", "plane-slash", "play-circle", "poll", "poll-h", "poo", "poo-storm", "poop",
+            "portrait", "pound-sign", "pray", "praying-hands", "prescription", "prescription-bottle-alt", "procedures",
+            "project-diagram", "pump-medical", "pump-soap", "puzzle-piece", "question-circle", "quidditch", "quote-left",
+            "quote-right", "quran", "radiation", "radiation-alt", "rainbow", "random", "record-vinyl", "recycle", "redo-alt",
+            "registered", "remove-format", "reply", "reply-all", "republican", "restroom", "retweet", "ribbon", "ring",
+            "road", "route", "rss-square", "ruble-sign", "ruler-combined", "ruler-horizontal", "ruler-vertical", "running",
+            "rupee-sign", "sad-cry", "sad-tear", "save", "sd-card", "search-dollar", "search-location", "search-minus",
+            "search-plus", "server", "shapes", "share-alt", "share-alt-square", "share-square", "shekel-sign", "shield-virus",
+            "shoe-prints", "shower", "shuttle-van", "sign", "sign-in-alt", "sign-language", "sign-out-alt", "signature",
+            "sim-card", "sink", "sitemap", "skating", "skiing", "skiing-nordic", "skull", "skull-crossbones", "slash",
+            "sleigh", "sliders-h", "smile", "smile-beam", "smile-wink", "smoking", "smoking-ban", "snowboarding", "snowman",
+            "snowplow", "soap", "socks", "solar-panel", "sort-alpha-down", "sort-alpha-down-alt", "sort-alpha-up",
+            "sort-alpha-up-alt", "sort-amount-down", "sort-amount-down-alt", "sort-amount-up", "sort-amount-up-alt",
+            "sort-down", "sort-numeric-down", "sort-numeric-down-alt", "sort-numeric-up", "sort-numeric-up-alt", "sort-up",
+            "spa", "space-shuttle", "spell-check", "spider", "spinner", "splotch", "spray-can", "square", "square-full",
+            "square-root-alt", "stamp", "star-and-crescent", "star-half", "star-half-alt", "star-of-david", "star-of-life",
+            "step-backward", "step-forward", "sticky-note", "stop-circle", "stopwatch", "stopwatch-20", "store-alt",
+            "store-alt-slash", "store-slash", "stream", "street-view", "strikethrough", "stroopwafel", "subscript",
+            "superscript", "surprise", "swatchbook", "swimming-pool", "synagogue", "sync", "sync-alt", "table-tennis",
+            "tablet-alt", "tablets", "tachometer-alt", "tags", "tape", "tasks", "teeth", "teeth-open", "tenge-sign",
+            "text-height", "text-width", "th", "th-large", "th-list", "theater-masks", "thermometer", "thermometer-empty",
+            "thermometer-full", "thermometer-half", "thermometer-quarter", "thermometer-three-quarters", "thumbs-down",
+            "thumbs-up", "thumbtack", "ticket-alt", "times-circle", "tint-slash", "tired", "toggle-off", "toggle-on",
+            "toilet", "toilet-paper", "toilet-paper-slash", "toolbox", "tooth", "torah", "torii-gate", "tractor",
+            "trademark", "traffic-light", "trailer", "tram", "transgender", "transgender-alt", "trash-alt", "trash-restore",
+            "trash-restore-alt", "truck-loading", "truck-monster", "truck-moving", "truck-pickup", "tshirt", "tty",
+            "umbrella-beach", "underline", "undo-alt", "universal-access", "unlink", "unlock-alt", "user-alt",
+            "user-alt-slash", "user-astronaut", "user-check", "user-circle", "user-clock", "user-cog", "user-edit",
+            "user-friends", "user-graduate", "user-injured", "user-lock", "user-md", "user-minus", "user-ninja",
+            "user-nurse", "user-plus", "user-secret", "user-shield", "user-slash", "user-tag", "user-tie", "user-times",
+            "users-slash", "utensil-spoon", "vector-square", "venus", "venus-double", "venus-mars", "vest", "vest-patches",
+            "vial", "vials", "video-slash", "vihara", "virus", "virus-slash", "viruses", "voicemail", "volleyball-ball",
+            "volume-down", "volume-mute", "vote-yea", "vr-cardboard", "walking", "warehouse", "wave-square", "weight-hanging",
+            "wheelchair", "window-close", "window-maximize", "window-minimize", "window-restore", "wine-bottle",
+            "wine-glass-alt", "won-sign", "wrench", "x-ray", "yen-sign", "yin-yang"
+        ];
+
+        // Generate additional icons
+        for (let i = 0; i < 300; i++) {
+            const category = additionalCategories[Math.floor(Math.random() * additionalCategories.length)];
+            let style, iconName;
+            
+            if (Math.random() > 0.9) {
+                style = "fab";
+                const brandNames = ["apple", "microsoft", "google", "amazon", "spotify", "netflix", "paypal", "visa", "mastercard", "bitcoin", "android", "chrome", "firefox", "edge", "safari", "opera", "linux", "ubuntu", "windows", "apple-pay", "google-pay", "cc-visa", "cc-mastercard", "cc-amex", "cc-paypal", "cc-stripe"];
+                iconName = brandNames[Math.floor(Math.random() * brandNames.length)];
+            } else {
+                style = "fas";
+                iconName = commonIconNames[Math.floor(Math.random() * commonIconNames.length)];
+            }
+            
+            const label = iconName.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+            const popularity = Math.floor(Math.random() * 30) + 40;
+            const usage = Math.floor(Math.random() * 30) + 40;
+            const tags = [category, ...iconName.split('-')];
+            
+            iconDatabase.push({
+                name: `${style} fa-${iconName}`,
+                category: category,
+                label: label,
+                tags: tags.slice(0, 3),
+                popularity: popularity,
+                usage: usage
+            });
+        }
+
+        // Sort by popularity initially
+        iconDatabase.sort((a, b) => b.popularity - a.popularity);
+
+        // DOM Elements
+        const iconsGrid = document.getElementById('iconsGrid');
+        const searchInput = document.getElementById('searchInput');
+        const categoryFilter = document.getElementById('categoryFilter');
+        const recentCopiesList = document.getElementById('recentCopies');
+        const popularIconsList = document.getElementById('popularIcons');
+        const toast = document.getElementById('toast');
+        const toastTitle = document.getElementById('toastTitle');
+        const toastMessage = document.getElementById('toastMessage');
+        const toastClose = document.getElementById('toastClose');
+        const loading = document.getElementById('loading');
+        const emptyState = document.getElementById('emptyState');
+        const resultsInfo = document.getElementById('resultsInfo');
+        const showingCount = document.getElementById('showingCount');
+        const totalCount = document.getElementById('totalCount');
+        const totalIcons = document.getElementById('totalIcons');
+        const totalCategories = document.getElementById('totalCategories');
+        const iconCount = document.getElementById('iconCount');
+        const pagination = document.getElementById('pagination');
+        const copyCdnBtn = document.getElementById('copyCdnBtn');
+        const sortSelect = document.getElementById('sortSelect');
+        const viewToggleButtons = document.querySelectorAll('.view-toggle button');
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const resetSearchBtn = document.getElementById('resetSearchBtn');
+        const selectAllBtn = document.getElementById('selectAllBtn');
+        const clearSelectionBtn = document.getElementById('clearSelectionBtn');
+        const exportBtn = document.getElementById('exportBtn');
+        const exportOptions = document.getElementById('exportOptions');
+        const batchSelectMode = document.getElementById('batchSelectMode');
+        const selectedCount = document.getElementById('selectedCount');
+        const copySelectedBtn = document.getElementById('copySelectedBtn');
+        const clearBatchBtn = document.getElementById('clearBatchBtn');
+
+        // Variables
+        let currentCategory = 'all';
+        let currentSearch = '';
+        let currentPage = 1;
+        let currentSort = 'popularity';
+        let currentView = 'grid';
+        const iconsPerPage = 60;
+        let filteredIcons = [];
+        let selectedIcons = new Set();
+        let recentCopies = JSON.parse(localStorage.getItem('iconHubRecentCopies')) || [
+            { name: "fas fa-heart", label: "Heart" },
+            { name: "fas fa-star", label: "Star" },
+            { name: "fas fa-home", label: "Home" },
+            { name: "fas fa-search", label: "Search" },
+            { name: "fas fa-user", label: "User" }
+        ];
+
+        // Initialize the app
+        function init() {
+            // Update stats
+            const categories = new Set(iconDatabase.map(icon => icon.category));
+            totalIcons.textContent = iconDatabase.length.toLocaleString();
+            totalCategories.textContent = categories.size;
+            
+            displayCategories();
+            displayIcons();
+            updateRecentCopies();
+            updatePopularIcons();
+            setupEventListeners();
+            updateBatchSelectMode();
+        }
+
+        // Display category filter buttons
+        function displayCategories() {
+            // Get unique categories sorted by icon count
+            const categories = ['all', ...Array.from(new Set(iconDatabase.map(icon => icon.category)))]
+                .filter(cat => cat !== 'all')
+                .sort((a, b) => {
+                    const countA = iconDatabase.filter(icon => icon.category === a).length;
+                    const countB = iconDatabase.filter(icon => icon.category === b).length;
+                    return countB - countA;
+                });
+            
+            // Add 'all' at the beginning
+            categories.unshift('all');
+            
+            const categoryIcons = {
+                'all': 'fas fa-th-large',
+                'social': 'fas fa-share-alt',
+                'ui': 'fas fa-sliders-h',
+                'business': 'fas fa-briefcase',
+                'technology': 'fas fa-microchip',
+                'weather': 'fas fa-cloud-sun',
+                'travel': 'fas fa-plane',
+                'medical': 'fas fa-heartbeat',
+                'food': 'fas fa-utensils',
+                'education': 'fas fa-graduation-cap',
+                'sports': 'fas fa-futbol',
+                'music': 'fas fa-music',
+                'shopping': 'fas fa-shopping-cart',
+                'security': 'fas fa-shield-alt',
+                'communication': 'fas fa-comments',
+                'tools': 'fas fa-wrench',
+                'nature': 'fas fa-leaf',
+                'entertainment': 'fas fa-gamepad',
+                'transportation': 'fas fa-truck',
+                'finance': 'fas fa-money-bill-wave',
+                'health': 'fas fa-running',
+                'general': 'fas fa-star'
+            };
+            
+            categories.forEach(category => {
+                const button = document.createElement('button');
+                button.className = `category-btn ${category === 'all' ? 'active' : ''}`;
+                button.dataset.category = category;
+                
+                // Format category name for display
+                const displayName = category === 'all' ? 'All Icons' : 
+                                  category.charAt(0).toUpperCase() + category.slice(1);
+                
+                // Get icon count for this category
+                const iconCount = category === 'all' ? 
+                    iconDatabase.length : 
+                    iconDatabase.filter(icon => icon.category === category).length;
+                
+                button.innerHTML = `
+                    <i class="${categoryIcons[category] || 'fas fa-circle'}"></i>
+                    ${displayName}
+                    <span style="margin-left: 6px; font-size: 0.8em; opacity: 0.7;">${iconCount}</span>
+                `;
+                
+                categoryFilter.appendChild(button);
+            });
+        }
+
+        // Display icons with pagination
+        function displayIcons() {
+            loading.style.display = 'block';
+            iconsGrid.innerHTML = '';
+            
+            // Filter icons based on category and search
+            filteredIcons = iconDatabase.filter(icon => {
+                const matchesCategory = currentCategory === 'all' || icon.category === currentCategory;
+                const matchesSearch = currentSearch === '' || 
+                                    icon.label.toLowerCase().includes(currentSearch.toLowerCase()) || 
+                                    icon.name.toLowerCase().includes(currentSearch.toLowerCase()) ||
+                                    (icon.tags && icon.tags.some(tag => tag.toLowerCase().includes(currentSearch.toLowerCase())));
+                
+                return matchesCategory && matchesSearch;
+            });
+            
+            // Sort icons
+            sortIcons(filteredIcons);
+            
+            // Calculate pagination
+            const totalPages = Math.ceil(filteredIcons.length / iconsPerPage);
+            const startIndex = (currentPage - 1) * iconsPerPage;
+            const endIndex = Math.min(startIndex + iconsPerPage, filteredIcons.length);
+            const iconsToShow = filteredIcons.slice(startIndex, endIndex);
+            
+            // Update results info
+            showingCount.textContent = (startIndex + 1).toLocaleString();
+            totalCount.textContent = filteredIcons.length.toLocaleString();
+            resultsInfo.textContent = `Showing ${startIndex + 1}-${endIndex} of ${filteredIcons.length.toLocaleString()} icons`;
+            
+            // Show empty state if no results
+            if (filteredIcons.length === 0) {
+                emptyState.style.display = 'block';
+                pagination.style.display = 'none';
+                loading.style.display = 'none';
+                return;
+            } else {
+                emptyState.style.display = 'none';
+                pagination.style.display = 'flex';
+            }
+            
+            // Display icons
+            iconsToShow.forEach(icon => {
+                const iconElement = document.createElement('div');
+                iconElement.className = `icon-item ${currentView === 'list' ? 'list-view' : ''}`;
+                iconElement.dataset.name = icon.name;
+                iconElement.dataset.label = icon.label;
+                
+                if (selectedIcons.has(icon.name)) {
+                    iconElement.classList.add('selected');
+                }
+                
+                // Determine icon type
+                const typeClass = icon.name.startsWith('fab') ? 'fab' : 'fas';
+                const typeLabel = icon.name.startsWith('fab') ? 'brand' : 'solid';
+                
+                // Get icon class name
+                const iconClass = icon.name.split(' ')[1] || icon.name;
+                
+                iconElement.innerHTML = `
+                    <span class="icon-type">${typeLabel}</span>
+                    <i class="${icon.name}"></i>
+                    <div class="icon-name">${icon.label}</div>
+                    ${icon.tags ? `<div class="icon-tags">${icon.tags.slice(0, 2).map(tag => `<span class="icon-tag">${tag}</span>`).join('')}</div>` : ''}
+                    <button class="copy-btn" data-icon="${icon.name}" data-label="${icon.label}">
+                        <i class="fas fa-copy"></i> Copy Code
+                    </button>
+                    <div class="batch-checkbox" style="position: absolute; top: 12px; left: 12px; display: none;">
+                        <input type="checkbox" ${selectedIcons.has(icon.name) ? 'checked' : ''} data-icon="${icon.name}">
+                    </div>
+                `;
+                
+                iconsGrid.appendChild(iconElement);
+            });
+            
+            // Update view mode
+            updateViewMode();
+            
+            // Update pagination
+            updatePagination(totalPages);
+            
+            // Hide loading
+            setTimeout(() => {
+                loading.style.display = 'none';
+            }, 300);
+        }
+
+        // Sort icons based on current sort option
+        function sortIcons(icons) {
+            switch(currentSort) {
+                case 'name':
+                    icons.sort((a, b) => a.label.localeCompare(b.label));
+                    break;
+                case 'newest':
+                    // Since we don't have a date, sort by usage as proxy
+                    icons.sort((a, b) => b.usage - a.usage);
+                    break;
+                case 'category':
+                    icons.sort((a, b) => {
+                        if (a.category === b.category) {
+                            return a.label.localeCompare(b.label);
+                        }
+                        return a.category.localeCompare(b.category);
+                    });
+                    break;
+                case 'popularity':
+                default:
+                    icons.sort((a, b) => b.popularity - a.popularity);
+                    break;
+            }
+        }
+
+        // Update view mode (grid/list)
+        function updateViewMode() {
+            if (currentView === 'list') {
+                iconsGrid.style.gridTemplateColumns = '1fr';
+                iconsGrid.querySelectorAll('.icon-item').forEach(item => {
+                    item.style.flexDirection = 'row';
+                    item.style.justifyContent = 'flex-start';
+                    item.style.padding = '1rem';
+                    
+                    const icon = item.querySelector('i');
+                    const iconName = item.querySelector('.icon-name');
+                    const copyBtn = item.querySelector('.copy-btn');
+                    const iconTags = item.querySelector('.icon-tags');
+                    
+                    if (icon) icon.style.marginRight = '1rem';
+                    if (iconName) iconName.style.marginBottom = '0';
+                    if (copyBtn) {
+                        copyBtn.style.width = 'auto';
+                        copyBtn.style.marginLeft = 'auto';
+                    }
+                    if (iconTags) {
+                        iconTags.style.marginLeft = '1rem';
+                        iconTags.style.marginTop = '0';
+                    }
+                });
+            } else {
+                iconsGrid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(200px, 1fr))';
+                iconsGrid.querySelectorAll('.icon-item').forEach(item => {
+                    item.style.flexDirection = 'column';
+                    item.style.justifyContent = 'center';
+                    item.style.padding = '2rem 1.5rem';
+                    
+                    const icon = item.querySelector('i');
+                    const iconName = item.querySelector('.icon-name');
+                    const copyBtn = item.querySelector('.copy-btn');
+                    const iconTags = item.querySelector('.icon-tags');
+                    
+                    if (icon) icon.style.marginRight = '0';
+                    if (iconName) iconName.style.marginBottom = '1rem';
+                    if (copyBtn) {
+                        copyBtn.style.width = '100%';
+                        copyBtn.style.marginLeft = '0';
+                    }
+                    if (iconTags) {
+                        iconTags.style.marginLeft = '0';
+                        iconTags.style.marginTop = '0.5rem';
+                    }
+                });
+            }
+            
+            // Update batch selection checkboxes
+            const checkboxes = iconsGrid.querySelectorAll('.batch-checkbox');
+            checkboxes.forEach(checkbox => {
+                checkbox.style.display = selectedIcons.size > 0 ? 'block' : 'none';
+            });
+        }
+
+        // Update pagination controls
+        function updatePagination(totalPages) {
+            pagination.innerHTML = '';
+            
+            if (totalPages <= 1) return;
+            
+            // Previous button
+            const prevButton = document.createElement('button');
+            prevButton.className = 'page-btn';
+            prevButton.id = 'prevPage';
+            prevButton.innerHTML = '<i class="fas fa-chevron-left"></i>';
+            prevButton.disabled = currentPage === 1;
+            pagination.appendChild(prevButton);
+            
+            // Page numbers
+            const maxPagesToShow = 5;
+            let startPage = Math.max(1, currentPage - Math.floor(maxPagesToShow / 2));
+            let endPage = Math.min(totalPages, startPage + maxPagesToShow - 1);
+            
+            if (endPage - startPage + 1 < maxPagesToShow) {
+                startPage = Math.max(1, endPage - maxPagesToShow + 1);
+            }
+            
+            // First page
+            if (startPage > 1) {
+                const firstPageBtn = document.createElement('button');
+                firstPageBtn.className = 'page-btn';
+                firstPageBtn.textContent = '1';
+                firstPageBtn.dataset.page = 1;
+                pagination.appendChild(firstPageBtn);
+                
+                if (startPage > 2) {
+                    const ellipsis = document.createElement('span');
+                    ellipsis.textContent = '...';
+                    ellipsis.style.padding = '0.5rem';
+                    pagination.appendChild(ellipsis);
+                }
+            }
+            
+            // Page numbers
+            for (let i = startPage; i <= endPage; i++) {
+                const pageBtn = document.createElement('button');
+                pageBtn.className = `page-btn ${i === currentPage ? 'active' : ''}`;
+                pageBtn.textContent = i;
+                pageBtn.dataset.page = i;
+                pagination.appendChild(pageBtn);
+            }
+            
+            // Last page
+            if (endPage < totalPages) {
+                if (endPage < totalPages - 1) {
+                    const ellipsis = document.createElement('span');
+                    ellipsis.textContent = '...';
+                    ellipsis.style.padding = '0.5rem';
+                    pagination.appendChild(ellipsis);
+                }
+                
+                const lastPageBtn = document.createElement('button');
+                lastPageBtn.className = 'page-btn';
+                lastPageBtn.textContent = totalPages;
+                lastPageBtn.dataset.page = totalPages;
+                pagination.appendChild(lastPageBtn);
+            }
+            
+            // Next button
+            const nextButton = document.createElement('button');
+            nextButton.className = 'page-btn';
+            nextButton.id = 'nextPage';
+            nextButton.innerHTML = '<i class="fas fa-chevron-right"></i>';
+            nextButton.disabled = currentPage === totalPages;
+            pagination.appendChild(nextButton);
+        }
+
+        // Update recent copies list
+        function updateRecentCopies() {
+            recentCopiesList.innerHTML = '';
+            
+            recentCopies.slice(0, 5).forEach(icon => {
+                const recentIcon = document.createElement('div');
+                recentIcon.className = 'recent-icon';
+                recentIcon.dataset.name = icon.name;
+                recentIcon.dataset.label = icon.label;
+                recentIcon.innerHTML = `
+                    <i class="${icon.name}"></i>
+                    <span>${icon.label}</span>
+                    <button class="copy-again" title="Copy again">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                `;
+                recentCopiesList.appendChild(recentIcon);
+            });
+        }
+
+        // Update popular icons list
+        function updatePopularIcons() {
+            popularIconsList.innerHTML = '';
+            
+            // Get top 5 most popular icons
+            const popularIcons = [...iconDatabase]
+                .sort((a, b) => b.popularity - a.popularity)
+                .slice(0, 5);
+            
+            popularIcons.forEach(icon => {
+                const popularIcon = document.createElement('div');
+                popularIcon.className = 'recent-icon';
+                popularIcon.dataset.name = icon.name;
+                popularIcon.dataset.label = icon.label;
+                popularIcon.innerHTML = `
+                    <i class="${icon.name}"></i>
+                    <span>${icon.label}</span>
+                    <button class="copy-again" title="Copy">
+                        <i class="fas fa-copy"></i>
+                    </button>
+                `;
+                popularIconsList.appendChild(popularIcon);
+            });
+        }
+
+        // Copy icon code to clipboard
+        function copyIconCode(iconName, iconLabel) {
+            const codeToCopy = `<i class="${iconName}"></i>`;
+            
+            // Use modern clipboard API if available
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(codeToCopy)
+                    .then(() => {
+                        showSuccess(iconName, iconLabel);
+                    })
+                    .catch(err => {
+                        console.error('Clipboard API failed:', err);
+                        fallbackCopy(iconName, iconLabel);
+                    });
+            } else {
+                fallbackCopy(iconName, iconLabel);
+            }
+        }
+
+        // Copy multiple icons
+        function copyMultipleIcons(iconNames) {
+            const codes = iconNames.map(name => `<i class="${name}"></i>`).join('\n');
+            
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(codes)
+                    .then(() => {
+                        showToast(`Copied ${iconNames.length} icons`, 'Multiple icons copied to clipboard');
+                    })
+                    .catch(err => {
+                        console.error('Clipboard API failed:', err);
+                        fallbackCopyMultiple(iconNames);
+                    });
+            } else {
+                fallbackCopyMultiple(iconNames);
+            }
+        }
+
+        // Fallback copy method
+        function fallbackCopy(iconName, iconLabel) {
+            const textarea = document.createElement('textarea');
+            textarea.value = `<i class="${iconName}"></i>`;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            
+            try {
+                document.execCommand('copy');
+                showSuccess(iconName, iconLabel);
+            } catch (err) {
+                console.error('Fallback copy failed:', err);
+                showToast('Error', 'Failed to copy to clipboard', 'error');
+            }
+            
+            document.body.removeChild(textarea);
+        }
+
+        // Fallback for multiple icons
+        function fallbackCopyMultiple(iconNames) {
+            const codes = iconNames.map(name => `<i class="${name}"></i>`).join('\n');
+            const textarea = document.createElement('textarea');
+            textarea.value = codes;
+            document.body.appendChild(textarea);
+            textarea.select();
+            
+            try {
+                document.execCommand('copy');
+                showToast(`Copied ${iconNames.length} icons`, 'Multiple icons copied to clipboard');
+            } catch (err) {
+                console.error('Fallback copy failed:', err);
+                showToast('Error', 'Failed to copy icons', 'error');
+            }
+            
+            document.body.removeChild(textarea);
+        }
+
+        // Show success notification and update recent copies
+        function showSuccess(iconName, iconLabel) {
+            // Add to recent copies
+            const newCopy = { name: iconName, label: iconLabel };
+            
+            // Remove if already exists
+            const existingIndex = recentCopies.findIndex(icon => icon.name === iconName);
+            if (existingIndex !== -1) {
+                recentCopies.splice(existingIndex, 1);
+            }
+            
+            // Add to beginning
+            recentCopies.unshift(newCopy);
+            
+            // Keep only last 10
+            if (recentCopies.length > 10) {
+                recentCopies = recentCopies.slice(0, 10);
+            }
+            
+            // Save to localStorage
+            localStorage.setItem('iconHubRecentCopies', JSON.stringify(recentCopies));
+            
+            // Update UI
+            updateRecentCopies();
+            
+            // Show toast
+            showToast('Icon Copied', `<code>&lt;i class="${iconName}"&gt;&lt;/i&gt;</code>`);
+            
+            // Highlight the copied icon
+            const iconElement = document.querySelector(`.icon-item[data-name="${iconName}"]`);
+            if (iconElement) {
+                iconElement.classList.add('copied');
+                setTimeout(() => {
+                    iconElement.classList.remove('copied');
+                }, 600);
+            }
+        }
+
+        // Show toast notification
+        function showToast(title, message, type = 'success') {
+            toastTitle.textContent = title;
+            toastMessage.innerHTML = message;
+            
+            // Set icon based on type
+            const icon = toast.querySelector('i');
+            if (type === 'error') {
+                icon.className = 'fas fa-exclamation-circle';
+                icon.style.color = 'var(--danger)';
+            } else if (type === 'warning') {
+                icon.className = 'fas fa-exclamation-triangle';
+                icon.style.color = 'var(--warning)';
+            } else {
+                icon.className = 'fas fa-check-circle';
+                icon.style.color = 'var(--success)';
+            }
+            
+            toast.classList.add('show');
+            
+            // Auto-hide after 3 seconds
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Copy CDN link
+        function copyCdnLink() {
+            const cdnLink = '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">';
+            
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(cdnLink)
+                    .then(() => {
+                        showToast('CDN Copied', 'Font Awesome CDN link copied to clipboard');
+                    })
+                    .catch(err => {
+                        console.error('Clipboard API failed:', err);
+                        showToast('Error', 'Failed to copy CDN link', 'error');
+                    });
+            } else {
+                const textarea = document.createElement('textarea');
+                textarea.value = cdnLink;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast('CDN Copied', 'Font Awesome CDN link copied to clipboard');
+            }
+        }
+
+        // Toggle batch selection mode
+        function updateBatchSelectMode() {
+            if (selectedIcons.size > 0) {
+                batchSelectMode.classList.add('active');
+                selectedCount.textContent = `${selectedIcons.size} selected`;
+                
+                // Show checkboxes
+                iconsGrid.querySelectorAll('.batch-checkbox').forEach(checkbox => {
+                    checkbox.style.display = 'block';
+                });
+            } else {
+                batchSelectMode.classList.remove('active');
+                
+                // Hide checkboxes
+                iconsGrid.querySelectorAll('.batch-checkbox').forEach(checkbox => {
+                    checkbox.style.display = 'none';
+                });
+            }
+        }
+
+        // Toggle icon selection
+        function toggleIconSelection(iconName) {
+            if (selectedIcons.has(iconName)) {
+                selectedIcons.delete(iconName);
+            } else {
+                selectedIcons.add(iconName);
+            }
+            updateBatchSelectMode();
+        }
+
+        // Select all icons
+        function selectAllIcons() {
+            const currentIcons = filteredIcons
+                .slice((currentPage - 1) * iconsPerPage, currentPage * iconsPerPage)
+                .map(icon => icon.name);
+            
+            currentIcons.forEach(iconName => {
+                selectedIcons.add(iconName);
+            });
+            
+            updateBatchSelectMode();
+            displayIcons(); // Re-render to show checkboxes
+        }
+
+        // Clear selection
+        function clearSelection() {
+            selectedIcons.clear();
+            updateBatchSelectMode();
+            displayIcons(); // Re-render to hide checkboxes
+        }
+
+        // Export icons
+        function exportIcons(format) {
+            const iconsToExport = Array.from(selectedIcons).map(iconName => {
+                return iconDatabase.find(icon => icon.name === iconName);
+            }).filter(Boolean);
+            
+            if (iconsToExport.length === 0) {
+                showToast('No Icons Selected', 'Please select icons to export', 'warning');
+                return;
+            }
+            
+            let exportData = '';
+            
+            switch(format) {
+                case 'html':
+                    exportData = iconsToExport.map(icon => `<i class="${icon.name}"></i>`).join('\n');
+                    break;
+                case 'css':
+                    exportData = iconsToExport.map(icon => {
+                        const iconClass = icon.name.split(' ')[1];
+                        return `.${iconClass}:before { content: "\\${getUnicode(icon.name)}"; }`;
+                    }).join('\n');
+                    break;
+                case 'json':
+                    exportData = JSON.stringify(iconsToExport.map(icon => ({
+                        name: icon.name,
+                        label: icon.label,
+                        category: icon.category,
+                        tags: icon.tags
+                    })), null, 2);
+                    break;
+            }
+            
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(exportData)
+                    .then(() => {
+                        showToast('Exported', `${iconsToExport.length} icons exported as ${format.toUpperCase()}`, 'success');
+                    })
+                    .catch(err => {
+                        console.error('Clipboard API failed:', err);
+                        showToast('Error', 'Failed to export icons', 'error');
+                    });
+            } else {
+                const textarea = document.createElement('textarea');
+                textarea.value = exportData;
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast('Exported', `${iconsToExport.length} icons exported as ${format.toUpperCase()}`, 'success');
+            }
+            
+            // Hide export options
+            exportOptions.classList.remove('show');
+        }
+
+        // Get unicode for CSS export (simplified)
+        function getUnicode(iconName) {
+            // This is a simplified version - in a real app, you'd have a proper mapping
+            const unicodeMap = {
+                'fa-heart': 'f004',
+                'fa-star': 'f005',
+                'fa-home': 'f015',
+                'fa-user': 'f007',
+                'fa-search': 'f002'
+            };
+            
+            const iconClass = iconName.split(' ')[1];
+            return unicodeMap[iconClass] || 'f005';
+        }
+
+        // Set up event listeners
+        function setupEventListeners() {
+            // Search input
+            searchInput.addEventListener('input', () => {
+                currentSearch = searchInput.value;
+                currentPage = 1;
+                displayIcons();
+            });
+            
+            // Category buttons
+            categoryFilter.addEventListener('click', (e) => {
+                const categoryBtn = e.target.closest('.category-btn');
+                if (categoryBtn) {
+                    // Update active button
+                    document.querySelectorAll('.category-btn').forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    categoryBtn.classList.add('active');
+                    
+                    // Update category and display icons
+                    currentCategory = categoryBtn.dataset.category;
+                    currentPage = 1;
+                    displayIcons();
+                }
+            });
+            
+            // Copy button clicks (event delegation)
+            iconsGrid.addEventListener('click', (e) => {
+                const copyBtn = e.target.closest('.copy-btn');
+                if (copyBtn) {
+                    const iconName = copyBtn.dataset.icon;
+                    const iconLabel = copyBtn.dataset.label;
+                    
+                    copyIconCode(iconName, iconLabel);
+                    return;
+                }
+                
+                // Click on icon item (not button)
+                if (e.target.closest('.icon-item') && !e.target.closest('.copy-btn') && !e.target.closest('.batch-checkbox')) {
+                    const iconItem = e.target.closest('.icon-item');
+                    const iconName = iconItem.dataset.name;
+                    const iconLabel = iconItem.dataset.label;
+                    
+                    copyIconCode(iconName, iconLabel);
+                }
+                
+                // Checkbox selection
+                const checkbox = e.target.closest('input[type="checkbox"]');
+                if (checkbox) {
+                    const iconName = checkbox.dataset.icon;
+                    toggleIconSelection(iconName);
+                    
+                    // Update checkbox state
+                    checkbox.checked = selectedIcons.has(iconName);
+                }
+            });
+            
+            // Recent icon clicks
+            recentCopiesList.addEventListener('click', (e) => {
+                const copyAgainBtn = e.target.closest('.copy-again');
+                const recentIcon = e.target.closest('.recent-icon');
+                
+                if (copyAgainBtn && recentIcon) {
+                    const iconName = recentIcon.dataset.name;
+                    const iconLabel = recentIcon.dataset.label;
+                    
+                    copyIconCode(iconName, iconLabel);
+                } else if (recentIcon && !copyAgainBtn) {
+                    const iconName = recentIcon.dataset.name;
+                    const iconLabel = recentIcon.dataset.label;
+                    
+                    copyIconCode(iconName, iconLabel);
+                }
+            });
+            
+            // Popular icon clicks
+            popularIconsList.addEventListener('click', (e) => {
+                const copyAgainBtn = e.target.closest('.copy-again');
+                const popularIcon = e.target.closest('.recent-icon');
+                
+                if (copyAgainBtn && popularIcon) {
+                    const iconName = popularIcon.dataset.name;
+                    const iconLabel = popularIcon.dataset.label;
+                    
+                    copyIconCode(iconName, iconLabel);
+                } else if (popularIcon && !copyAgainBtn) {
+                    const iconName = popularIcon.dataset.name;
+                    const iconLabel = popularIcon.dataset.label;
+                    
+                    copyIconCode(iconName, iconLabel);
+                }
+            });
+            
+            // Pagination event delegation
+            pagination.addEventListener('click', (e) => {
+                if (e.target.id === 'prevPage') {
+                    if (currentPage > 1) {
+                        currentPage--;
+                        displayIcons();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                } else if (e.target.id === 'nextPage') {
+                    const totalPages = Math.ceil(filteredIcons.length / iconsPerPage);
+                    if (currentPage < totalPages) {
+                        currentPage++;
+                        displayIcons();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                } else if (e.target.dataset.page) {
+                    currentPage = parseInt(e.target.dataset.page);
+                    displayIcons();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            });
+            
+            // Sort select
+            sortSelect.addEventListener('change', (e) => {
+                currentSort = e.target.value;
+                currentPage = 1;
+                displayIcons();
+            });
+            
+            // View toggle
+            viewToggleButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    viewToggleButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    currentView = button.dataset.view;
+                    displayIcons();
+                });
+            });
+            
+            // Copy CDN button
+            copyCdnBtn.addEventListener('click', copyCdnLink);
+            
+            // Dark mode toggle
+            darkModeToggle.addEventListener('click', () => {
+                document.body.classList.toggle('dark-mode');
+                const icon = darkModeToggle.querySelector('i');
+                if (document.body.classList.contains('dark-mode')) {
+                    icon.className = 'fas fa-sun';
+                    document.body.style.backgroundColor = '#0f172a';
+                    document.body.style.color = '#f1f5f9';
+                } else {
+                    icon.className = 'fas fa-moon';
+                    document.body.style.backgroundColor = '';
+                    document.body.style.color = '';
+                }
+            });
+            
+            // Reset search
+            resetSearchBtn.addEventListener('click', () => {
+                searchInput.value = '';
+                currentSearch = '';
+                currentPage = 1;
+                displayIcons();
+            });
+            
+            // Select all
+            selectAllBtn.addEventListener('click', selectAllIcons);
+            
+            // Clear selection
+            clearSelectionBtn.addEventListener('click', clearSelection);
+            
+            // Export toggle
+            exportBtn.addEventListener('click', () => {
+                exportOptions.classList.toggle('show');
+            });
+            
+            // Export options
+            document.querySelectorAll('.export-option').forEach(option => {
+                option.addEventListener('click', () => {
+                    const format = option.dataset.format;
+                    exportIcons(format);
+                });
+            });
+            
+            // Copy selected
+            copySelectedBtn.addEventListener('click', () => {
+                if (selectedIcons.size === 0) {
+                    showToast('No Icons Selected', 'Please select icons to copy', 'warning');
+                    return;
+                }
+                copyMultipleIcons(Array.from(selectedIcons));
+            });
+            
+            // Clear batch
+            clearBatchBtn.addEventListener('click', clearSelection);
+            
+            // Close export options when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!exportBtn.contains(e.target) && !exportOptions.contains(e.target)) {
+                    exportOptions.classList.remove('show');
+                }
+            });
+            
+            // Close toast
+            toastClose.addEventListener('click', () => {
+                toast.classList.remove('show');
+            });
+            
+            // Keyboard shortcuts
+            document.addEventListener('keydown', (e) => {
+                // Focus search on Ctrl/Cmd + K
+                if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+                    e.preventDefault();
+                    searchInput.focus();
+                }
+                
+                // Escape clears search and closes modals
+                if (e.key === 'Escape') {
+                    if (document.activeElement === searchInput) {
+                        searchInput.value = '';
+                        currentSearch = '';
+                        currentPage = 1;
+                        displayIcons();
+                    }
+                    exportOptions.classList.remove('show');
+                    toast.classList.remove('show');
+                }
+                
+                // Select all with Ctrl+A when not in input
+                if ((e.ctrlKey || e.metaKey) && e.key === 'a' && document.activeElement !== searchInput) {
+                    e.preventDefault();
+                    selectAllIcons();
+                }
+            });
+            
+            // Close toast on click outside
+            document.addEventListener('click', (e) => {
+                if (!toast.contains(e.target)) {
+                    toast.classList.remove('show');
+                }
+            });
+        }
+
+        // Initialize the app when DOM is loaded
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
